@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A&amp;A Global / TEN — SaaS Daycare &amp; Seguridad | Jaime Alvarez Vasquez</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html#projects" data-i18n="nav_back">← Portafolio</a>
+        <a href="#overview" data-i18n="nav_overview">Resumen</a>
+        <a href="#architecture" data-i18n="nav_arch">Arquitectura</a>
+        <a href="#contribution" data-i18n="nav_contrib">Contribución y Seguridad</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <a href="index.html" class="breadcrumb" data-i18n="back_home">← Volver al Portafolio</a>
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Caso de Estudio · SaaS Multitenant &amp; Seguridad Informática</span>
+      </div>
+      <h1 data-i18n="title">A&amp;A Global Creations / TEN — Ecosistema Daycare</h1>
+      <p class="hero-desc" data-i18n="subtitle">
+        Ecosistema full stack multitenant para la gestión integral de centros infantiles (matrículas, asistencia, documentos, facturación, control horario, portal de padres y firmas electrónicas), incluyendo seguridad informática en aplicaciones web y móviles.
+      </p>
+      <div class="tags">
+        <span class="tag">Next.js / TypeScript</span>
+        <span class="tag">React Native</span>
+        <span class="tag">Laravel / CodeIgniter</span>
+        <span class="tag">Multi-Tenancy</span>
+        <span class="tag">MySQL / PostgreSQL</span>
+        <span class="tag">Docker / Traefik / DocuSeal</span>
+        <span class="tag">AppSec</span>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="section-header">
+        <h2 data-i18n="ov_title">Resumen y Reto de Ingeniería</h2>
+        <span class="section-subtitle" data-i18n="ov_sub">Modernización multitenant web y móvil</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="ov_c1_t">Visión del Ecosistema</h3>
+          <p data-i18n="ov_c1_p">
+            TEN conecta el registro de centros y matrícula de niños con la operación diaria de asistencia (web, kiosco y móvil), gestión documental con firmas electrónicas, facturación, control de horas del personal y portal de acceso para padres.
+          </p>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="ov_c2_t">El Desafío Técnico</h3>
+          <p data-i18n="ov_c2_p">
+            Mantener aplicaciones PHP interconectadas mientras se introducen módulos modernos en Next.js y React Native, garantizando aislamiento de bases de datos por tenant, autenticación coordinada, generación de PDFs, tiempo real y seguridad de aplicaciones.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="section-header">
+        <h2 data-i18n="arch_title">Arquitectura del Ecosistema</h2>
+        <span class="section-subtitle" data-i18n="arch_sub">Web, móvil, datos e infraestructura</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="a1_t">Capa de Aplicaciones</h3>
+          <ul>
+            <li data-i18n="a1_1">Next.js, React y TypeScript para interfaces modernas multitenant.</li>
+            <li data-i18n="a1_2">Laravel y CodeIgniter para flujos consolidados de registro, facturación y administración.</li>
+            <li data-i18n="a1_3">React Native para asistencia móvil (check-in/out) y operación diaria en centros.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="a2_t">Datos, Infraestructura y Servicios</h3>
+          <ul>
+            <li data-i18n="a2_1">MySQL con aislamiento por tenant y PostgreSQL para el servicio de firmas electrónicas (DocuSeal).</li>
+            <li data-i18n="a2_2">Docker Compose + Traefik para enrutamiento, TLS y despliegue unificado.</li>
+            <li data-i18n="a2_3">Redis, Socket.IO, DomPDF/Puppeteer, email y almacenamiento S3.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contribution">
+      <div class="section-header">
+        <h2 data-i18n="contrib_title">Mi Contribución y Seguridad Informática</h2>
+        <span class="section-subtitle" data-i18n="contrib_sub">Desarrollo Full Stack y AppSec</span>
+      </div>
+      <div class="grid-3">
+        <div class="card-static">
+          <h3 data-i18n="c1_t">Arquitectura Multitenant</h3>
+          <ul>
+            <li data-i18n="c1_1">Resolución dinámica de tenant y acceso aislado a bases de datos por centro.</li>
+            <li data-i18n="c1_2">Interoperabilidad y transición progresiva entre módulos PHP legacy y Next.js.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c2_t">Flujos Web, Móvil y Documentos</h3>
+          <ul>
+            <li data-i18n="c2_1">Módulos en Next.js/TypeScript, React Native (check-in/out), facturación, kiosco y portal de padres.</li>
+            <li data-i18n="c2_2">Formularios dinámicos, generación de PDFs, envíos por correo y firmas electrónicas.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c3_t">Seguridad Informática (Web &amp; Móvil)</h3>
+          <ul>
+            <li data-i18n="c3_1">Evaluaciones de seguridad informática en aplicaciones web y móviles de A&amp;A Global.</li>
+            <li data-i18n="c3_2">Protección de aislamiento multitenant, control de accesos por rol, soporte Docker y depuración en producción.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong data-i18n="conf_lbl">Aviso de confidencialidad:</strong>
+        <span data-i18n="conf_txt">Los detalles internos, datos de centros educativos, credenciales y hallazgos específicos de seguridad se mantienen confidenciales.</span>
+      </div>
+
+      <div class="case-nav">
+        <a class="btn" href="case-pubms.html" data-i18n="nav_prev">← Anterior: PubMS (ERP)</a>
+        <a class="btn btn-primary" href="index.html" data-i18n="nav_home">Volver al Portafolio →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "A&A Global / TEN — SaaS Daycare & Seguridad | Jaime Alvarez Vasquez",
+        nav_back: "← Portafolio",
+        nav_overview: "Resumen",
+        nav_arch: "Arquitectura",
+        nav_contrib: "Contribución y Seguridad",
+        back_home: "← Volver al Portafolio",
+        badge: "Caso de Estudio · SaaS Multitenant & Seguridad Informática",
+        title: "A&A Global Creations / TEN — Ecosistema Daycare",
+        subtitle: "Ecosistema full stack multitenant para la gestión integral de centros infantiles (matrículas, asistencia, documentos, facturación, control horario, portal de padres y firmas electrónicas), incluyendo seguridad informática en aplicaciones web y móviles.",
+        ov_title: "Resumen y Reto de Ingeniería",
+        ov_sub: "Modernización multitenant web y móvil",
+        ov_c1_t: "Visión del Ecosistema",
+        ov_c1_p: "TEN conecta el registro de centros y matrícula de niños con la operación diaria de asistencia (web, kiosco y móvil), gestión documental con firmas electrónicas, facturación, control de horas del personal y portal de acceso para padres.",
+        ov_c2_t: "El Desafío Técnico",
+        ov_c2_p: "Mantener aplicaciones PHP interconectadas mientras se introducen módulos modernos en Next.js y React Native, garantizando aislamiento de bases de datos por tenant, autenticación coordinada, generación de PDFs, tiempo real y seguridad de aplicaciones.",
+        arch_title: "Arquitectura del Ecosistema",
+        arch_sub: "Web, móvil, datos e infraestructura",
+        a1_t: "Capa de Aplicaciones",
+        a1_1: "Next.js, React y TypeScript para interfaces modernas multitenant.",
+        a1_2: "Laravel y CodeIgniter para flujos consolidados de registro, facturación y administración.",
+        a1_3: "React Native para asistencia móvil (check-in/out) y operación diaria en centros.",
+        a2_t: "Datos, Infraestructura y Servicios",
+        a2_1: "MySQL con aislamiento por tenant y PostgreSQL para el servicio de firmas electrónicas (DocuSeal).",
+        a2_2: "Docker Compose + Traefik para enrutamiento, TLS y despliegue unificado.",
+        a2_3: "Redis, Socket.IO, DomPDF/Puppeteer, email y almacenamiento S3.",
+        contrib_title: "Mi Contribución y Seguridad Informática",
+        contrib_sub: "Desarrollo Full Stack y AppSec",
+        c1_t: "Arquitectura Multitenant",
+        c1_1: "Resolución dinámica de tenant y acceso aislado a bases de datos por centro.",
+        c1_2: "Interoperabilidad y transición progresiva entre módulos PHP legacy y Next.js.",
+        c2_t: "Flujos Web, Móvil y Documentos",
+        c2_1: "Módulos en Next.js/TypeScript, React Native (check-in/out), facturación, kiosco y portal de padres.",
+        c2_2: "Formularios dinámicos, generación de PDFs, envíos por correo y firmas electrónicas.",
+        c3_t: "Seguridad Informática (Web & Móvil)",
+        c3_1: "Evaluaciones de seguridad informática en aplicaciones web y móviles de A&A Global.",
+        c3_2: "Protección de aislamiento multitenant, control de accesos por rol, soporte Docker y depuración en producción.",
+        conf_lbl: "Aviso de confidencialidad:",
+        conf_txt: "Los detalles internos, datos de centros educativos, credenciales y hallazgos específicos de seguridad se mantienen confidenciales.",
+        nav_prev: "← Anterior: PubMS (ERP)",
+        nav_home: "Volver al Portafolio →"
+      },
+      en: {
+        page_title: "A&A Global / TEN — Daycare SaaS & Security | Jaime Alvarez Vasquez",
+        nav_back: "← Portfolio",
+        nav_overview: "Overview",
+        nav_arch: "Architecture",
+        nav_contrib: "Contribution & Security",
+        back_home: "← Back to Portfolio",
+        badge: "Case Study · Multi-Tenant SaaS & Application Security",
+        title: "A&A Global Creations / TEN — Daycare Ecosystem",
+        subtitle: "Multi-tenant full-stack ecosystem for childcare-center management (enrollment, attendance, documents, billing, staff time tracking, parent portal, and electronic signatures), including web and mobile application security.",
+        ov_title: "Overview & Engineering Challenge",
+        ov_sub: "Multi-tenant web & mobile modernization",
+        ov_c1_t: "Ecosystem Overview",
+        ov_c1_p: "TEN connects center registration and child enrollment with daily attendance (web, kiosk, mobile), document workflows with electronic signatures, invoicing, staff time tracking, and a parent-facing portal.",
+        ov_c2_t: "The Engineering Challenge",
+        ov_c2_p: "Maintaining interconnected PHP applications while introducing modern Next.js and React Native modules, enforcing tenant-isolated database access, coordinated authentication, PDF generation, real-time events, and application security.",
+        arch_title: "Ecosystem Architecture",
+        arch_sub: "Web, mobile, data, and infrastructure",
+        a1_t: "Application Layer",
+        a1_1: "Next.js, React, and TypeScript for modern multi-tenant web interfaces.",
+        a1_2: "Laravel and CodeIgniter supporting established registration, billing, and admin workflows.",
+        a1_3: "React Native for mobile attendance (check-in/out) and daily center operations.",
+        a2_t: "Data, Infrastructure & Services",
+        a2_1: "MySQL for tenant-isolated operational data and PostgreSQL for electronic signatures (DocuSeal).",
+        a2_2: "Docker Compose + Traefik for unified routing, TLS, and service orchestration.",
+        a2_3: "Redis, Socket.IO, DomPDF/Puppeteer, email delivery, and S3-compatible storage.",
+        contrib_title: "My Contribution & Application Security",
+        contrib_sub: "Full Stack Development & AppSec",
+        c1_t: "Multi-Tenant Architecture",
+        c1_1: "Dynamic tenant resolution and isolated per-center database access.",
+        c1_2: "Interoperability and progressive transition between legacy PHP modules and Next.js.",
+        c2_t: "Web, Mobile & Document Workflows",
+        c2_1: "Next.js/TypeScript modules, React Native (check-in/out), invoicing, kiosk, and parent portal.",
+        c2_2: "Dynamic forms, PDF generation, email delivery, and electronic signatures.",
+        c3_t: "Application Security (Web & Mobile)",
+        c3_1: "Application security assessments across A&A Global web and mobile applications.",
+        c3_2: "Multi-tenant isolation hardening, role-based access control, Docker support, and production debugging.",
+        conf_lbl: "Confidentiality Notice:",
+        conf_txt: "Internal details, childcare center records, credentials, and specific security findings remain confidential.",
+        nav_prev: "← Previous: PubMS (ERP)",
+        nav_home: "Back to Portfolio →"
+      }
+    };
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>

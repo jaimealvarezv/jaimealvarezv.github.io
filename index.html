@@ -4,553 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jaime Alvarez Vasquez — Portafolio | Full Stack &amp; Senior 4D Developer</title>
-  <meta name="description" content="Portafolio profesional de Jaime Alvarez Vasquez — Desarrollador Full Stack Senior & Especialista 4D. Consultor autónomo desde Portugal." />
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-subtle: #f1f5f9;
-      --text: #0f172a;
-      --text-secondary: #475569;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
-      --primary: #1b365d;
-      --accent: #2563eb;
-      --accent-soft: #eff6ff;
-      --accent-border: #bfdbfe;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
-      --radius: 12px;
-      --max-w: 1020px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root[data-theme="auto"] {
-        --bg: #0b1120;
-        --surface: #111827;
-        --surface-subtle: #1e293b;
-        --text: #f1f5f9;
-        --text-secondary: #cbd5e1;
-        --text-muted: #94a3b8;
-        --border: #1e293b;
-        --primary: #e2e8f0;
-        --accent: #60a5fa;
-        --accent-soft: rgba(37, 99, 235, 0.14);
-        --accent-border: rgba(96, 165, 250, 0.3);
-        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-        --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
-      }
-    }
-
-    :root[data-theme="dark"] {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-subtle: #1e293b;
-      --text: #f1f5f9;
-      --text-secondary: #cbd5e1;
-      --text-muted: #94a3b8;
-      --border: #1e293b;
-      --primary: #e2e8f0;
-      --accent: #60a5fa;
-      --accent-soft: rgba(37, 99, 235, 0.14);
-      --accent-border: rgba(96, 165, 250, 0.3);
-      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Top Bar */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: color-mix(in srgb, var(--bg) 88%, transparent);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .topbar-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 60px;
-      gap: 16px;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--primary);
-      letter-spacing: -0.01em;
-      white-space: nowrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 0.875rem;
-      font-weight: 500;
-    }
-
-    .nav-links a {
-      color: var(--text-secondary);
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .lang-switch {
-      display: inline-flex;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 2px;
-    }
-
-    .lang-btn {
-      border: 0;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-
-    .lang-btn[aria-pressed="true"] {
-      background: var(--surface);
-      color: var(--primary);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .icon-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-secondary);
-      cursor: pointer;
-      transition: border-color 0.15s ease, color 0.15s ease;
-    }
-
-    .icon-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-      }
-    }
-
-    /* Hero */
-    .hero {
-      padding: 56px 0 40px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-
-    .badge-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10b981;
-    }
-
-    .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.9rem, 3.6vw, 2.65rem);
-      line-height: 1.15;
-      letter-spacing: -0.025em;
-      color: var(--primary);
-    }
-
-    .hero-role {
-      margin: 0 0 16px;
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-    }
-
-    .hero-desc {
-      margin: 0 0 24px;
-      max-width: 72ch;
-      font-size: 1rem;
-      color: var(--text-secondary);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 9px;
-      font-size: 0.875rem;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-    }
-
-    .btn:hover {
-      text-decoration: none;
-      transform: translateY(-1px);
-      box-shadow: var(--shadow-sm);
-      border-color: var(--accent);
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #ffffff;
-      border-color: var(--primary);
-    }
-
-    :root[data-theme="dark"] .btn-primary {
-      background: var(--accent);
-      color: #0b1120;
-      border-color: var(--accent);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root[data-theme="auto"] .btn-primary {
-        background: var(--accent);
-        color: #0b1120;
-        border-color: var(--accent);
-      }
-    }
-
-    /* Sections */
-    section {
-      padding: 28px 0;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-header h2 {
-      margin: 0;
-      font-size: 1.25rem;
-      letter-spacing: -0.015em;
-      color: var(--primary);
-    }
-
-    .section-subtitle {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
-    /* Case Studies Grid */
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    @media (max-width: 760px) {
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--accent-border);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .card-icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-
-    .card-domain {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-      color: var(--primary);
-    }
-
-    .card p {
-      margin: 0 0 14px;
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 16px;
-    }
-
-    .tag {
-      font-size: 0.75rem;
-      font-weight: 500;
-      padding: 3px 9px;
-      border-radius: 6px;
-      background: var(--surface-subtle);
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-    }
-
-    .card-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    /* Expertise Grid */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    @media (max-width: 820px) {
-      .grid-3 {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .expertise-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .expertise-card h3 {
-      margin: 0 0 10px;
-      font-size: 1rem;
-      color: var(--primary);
-    }
-
-    .expertise-card ul {
-      margin: 0;
-      padding-left: 18px;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-    }
-
-    .expertise-card li + li {
-      margin-top: 6px;
-    }
-
-    .callout {
-      margin-top: 16px;
-      padding: 16px 20px;
-      border-radius: var(--radius);
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      font-size: 0.93rem;
-      color: var(--text);
-    }
-
-    .callout strong {
-      color: var(--primary);
-    }
-
-    /* Profile Grid */
-    .profile-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    @media (max-width: 820px) {
-      .profile-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 500px) {
-      .profile-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .profile-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-    }
-
-    .profile-label {
-      font-size: 0.75rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-      margin-bottom: 4px;
-    }
-
-    .profile-value {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--primary);
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 24px;
-      padding: 28px 0 44px;
-      border-top: 1px solid var(--border);
-      color: var(--text-muted);
-      font-size: 0.875rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    /* Print */
-    @media print {
-      .topbar, .hero-actions, .icon-btn {
-        display: none !important;
-      }
-      body {
-        background: #ffffff;
-        color: #111827;
-      }
-      .card, .expertise-card, .profile-item {
-        box-shadow: none;
-        break-inside: avoid;
-      }
-      .hero {
-        padding-top: 12px;
-      }
-    }
-  </style>
+  <meta name="description" content="Portafolio profesional de Jaime Alvarez Vasquez — Desarrollador Full Stack Senior, Especialista 4D y Seguridad Informática." />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#top" class="brand">Jaime Alvarez Vasquez</a>
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#projects" data-i18n="nav_projects">Casos de Estudio</a>
         <a href="#expertise" data-i18n="nav_expertise">Especialidades</a>
@@ -573,15 +33,14 @@
   </header>
 
   <main id="top" class="container">
-    <!-- Hero -->
     <section class="hero">
       <div class="badge">
         <span class="badge-dot" aria-hidden="true"></span>
-        <span data-i18n="hero_badge">Disponible para proyectos · Autónomo desde Portugal (Remoto)</span>
+        <span data-i18n="hero_badge">Disponible para proyectos · Remoto desde Portugal</span>
       </div>
       <h1>Jaime Alvarez Vasquez</h1>
       <p class="hero-role" data-i18n="hero_role">
-        Desarrollador Full Stack Senior &amp; Especialista 4D · Consultor de Software
+        Desarrollador Full Stack Senior &amp; Especialista 4D · Seguridad Informática
       </p>
       <p class="hero-desc" data-i18n="hero_desc">
         Diseño, modernizo, aseguro e integro aplicaciones empresariales críticas para el negocio, con amplia experiencia en desarrollo Full Stack (Node.js, TypeScript, React, Next.js), 4th Dimension (4D), seguridad informática (hacking ético en apps web y móviles), tecnología regulatoria, bases de datos y APIs REST.
@@ -602,7 +61,6 @@
       </div>
     </section>
 
-    <!-- Featured Case Studies -->
     <section id="projects">
       <div class="section-header">
         <h2 data-i18n="projects_title">Casos de Estudio Destacados</h2>
@@ -610,7 +68,6 @@
       </div>
 
       <div class="grid-2">
-        <!-- TaxiZone -->
         <article class="card">
           <div>
             <div class="card-top">
@@ -619,46 +76,44 @@
             </div>
             <h3 data-i18n="p1_title">TaxiZone — Movilidad y Despacho en Tiempo Real</h3>
             <p data-i18n="p1_desc">
-              Ecosistema de movilidad en tiempo real que conecta canales de pasajeros, operación de conductores, zonas geográficas, flujos de despacho y administración del servicio.
+              Ecosistema de movilidad en tiempo real que conecta canales de pasajeros, operación de conductores, zonas geográficas, flujos de despacho y automatización con IA.
             </p>
             <div class="tags">
-              <span class="tag">Real-Time Dispatch</span>
-              <span class="tag">Geolocation</span>
-              <span class="tag">Driver App</span>
-              <span class="tag">WhatsApp</span>
-              <span class="tag">Operations</span>
+              <span class="tag">Laravel 11</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Flutter</span>
+              <span class="tag">GeoJSON / Ray Casting</span>
+              <span class="tag">FastAPI / Gemini</span>
             </div>
           </div>
-          <a class="card-link" href="https://overjoyed-thrush-be0.notion.site/TaxiZone-Real-Time-Mobility-Dispatch-Ecosystem-3bdbd76a95748147ac26ca397b3b17ce?pvs=25" target="_blank" rel="noopener noreferrer">
+          <a class="card-link" href="case-taxizone.html">
             <span data-i18n="p1_link">Ver caso de estudio completo</span> →
           </a>
         </article>
 
-        <!-- AML -->
         <article class="card">
           <div>
             <div class="card-top">
               <div class="card-icon" aria-hidden="true">🛡️</div>
-              <span class="card-domain" data-i18n="p2_domain">RegTech &amp; Cumplimiento</span>
+              <span class="card-domain" data-i18n="p2_domain">RegTech &amp; Seguridad</span>
             </div>
             <h3 data-i18n="p2_title">Clear View Systems — AML, RegTech &amp; Seguridad</h3>
             <p data-i18n="p2_desc">
-              Tecnología regulatoria para identificar, validar, transformar y enviar transacciones financieras (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), junto con evaluaciones de seguridad informática (hacking ético) en aplicaciones web con Angular, backend .NET y sistemas 4th Dimension.
+              Tecnología regulatoria para validar y enviar reportes AML (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), junto con evaluaciones de seguridad informática (hacking ético) en Angular, .NET y 4D.
             </p>
             <div class="tags">
               <span class="tag">4D</span>
-              <span class="tag">AML</span>
+              <span class="tag">AML / FINTRAC</span>
               <span class="tag">Angular / .NET</span>
               <span class="tag">AppSec / Hacking Ético</span>
               <span class="tag">REST APIs</span>
             </div>
           </div>
-          <a class="card-link" href="https://overjoyed-thrush-be0.notion.site/AML-Regulatory-Data-Submission-Platform-3bdbd76a957481c499c8f95609a39433?pvs=25" target="_blank" rel="noopener noreferrer">
+          <a class="card-link" href="case-aml.html">
             <span data-i18n="p2_link">Ver caso de estudio completo</span> →
           </a>
         </article>
 
-        <!-- PubMS -->
         <article class="card">
           <div>
             <div class="card-top">
@@ -672,26 +127,25 @@
             <div class="tags">
               <span class="tag">4D</span>
               <span class="tag">MariaDB</span>
-              <span class="tag">Node.js</span>
+              <span class="tag">Node.js / Express</span>
               <span class="tag">REST APIs</span>
-              <span class="tag">Production Support</span>
+              <span class="tag">PM2</span>
             </div>
           </div>
-          <a class="card-link" href="https://overjoyed-thrush-be0.notion.site/PubMS-Printing-Industry-ERP-Modernization-3bdbd76a95748188806cd39ec8081e9a?pvs=25" target="_blank" rel="noopener noreferrer">
+          <a class="card-link" href="case-pubms.html">
             <span data-i18n="p3_link">Ver caso de estudio completo</span> →
           </a>
         </article>
 
-        <!-- TEN -->
         <article class="card">
           <div>
             <div class="card-top">
               <div class="card-icon" aria-hidden="true">🧸</div>
-              <span class="card-domain" data-i18n="p4_domain">SaaS Multitenant</span>
+              <span class="card-domain" data-i18n="p4_domain">SaaS Multitenant &amp; Seguridad</span>
             </div>
             <h3 data-i18n="p4_title">A&amp;A Global / TEN — SaaS Daycare &amp; Seguridad</h3>
             <p data-i18n="p4_desc">
-              Plataforma operativa multitenant para centros infantiles que conecta matrículas, asistencia, documentos, facturación, control horario, portal de padres y firmas electrónicas, incluyendo seguridad informática en aplicaciones web y móviles.
+              Plataforma operativa multitenant para centros infantiles que conecta matrículas, asistencia, documentos, facturación, firmas electrónicas y seguridad en apps web y móviles.
             </p>
             <div class="tags">
               <span class="tag">Next.js</span>
@@ -702,18 +156,17 @@
               <span class="tag">Docker</span>
             </div>
           </div>
-          <a class="card-link" href="https://overjoyed-thrush-be0.notion.site/TEN-Daycare-Management-Ecosystem-3bdbd76a957481dfb7b6e1d7f5422502?pvs=25" target="_blank" rel="noopener noreferrer">
+          <a class="card-link" href="case-ten.html">
             <span data-i18n="p4_link">Ver caso de estudio completo</span> →
           </a>
         </article>
       </div>
     </section>
 
-    <!-- Core Expertise -->
     <section id="expertise">
       <div class="section-header">
         <h2 data-i18n="exp_title">Especialidades Técnicas</h2>
-        <span class="section-subtitle" data-i18n="exp_sub">Arquitectura, modernización y soporte en producción</span>
+        <span class="section-subtitle" data-i18n="exp_sub">Arquitectura, modernización, seguridad y producción</span>
       </div>
 
       <div class="grid-3">
@@ -751,12 +204,11 @@
       <div class="callout">
         <strong data-i18n="focus_label">Enfoque de ingeniería:</strong>
         <span data-i18n="focus_text">
-          preservar los flujos empresariales probados en producción mientras se incorporan accesos modernos a datos, integraciones, validación robusta y arquitectura mantenible.
+          preservar los flujos empresariales probados en producción mientras se incorporan accesos modernos a datos, integraciones, seguridad y arquitectura mantenible.
         </span>
       </div>
     </section>
 
-    <!-- Professional Profile -->
     <section id="profile">
       <div class="section-header">
         <h2 data-i18n="prof_title">Perfil Profesional</h2>
@@ -769,8 +221,8 @@
           <div class="profile-value" data-i18n="prof_role_val">Full Stack Senior &amp; Consultor 4D</div>
         </div>
         <div class="profile-item">
-          <div class="profile-label" data-i18n="prof_loc_lbl">Base y Facturación</div>
-          <div class="profile-value" data-i18n="prof_loc_val">Portugal (Autónomo B2B / UE)</div>
+          <div class="profile-label" data-i18n="prof_edu_lbl">Formación</div>
+          <div class="profile-value" data-i18n="prof_edu_val">Ingeniería Informática (Sistemas)</div>
         </div>
         <div class="profile-item">
           <div class="profile-label" data-i18n="prof_mod_lbl">Modalidad</div>
@@ -783,14 +235,13 @@
       </div>
     </section>
 
-    <!-- Contact -->
     <section id="contact">
       <div class="section-header">
         <h2 data-i18n="contact_title">Contacto</h2>
         <span class="section-subtitle" data-i18n="contact_sub">Disponible para nuevos proyectos</span>
       </div>
       <div class="callout">
-        <strong data-i18n="contact_headline">Abierto a oportunidades como Desarrollador Full Stack Senior, Especialista 4D y Consultor Autónomo.</strong><br />
+        <strong data-i18n="contact_headline">Abierto a oportunidades como Desarrollador Full Stack Senior, Especialista 4D y Seguridad de Aplicaciones.</strong><br />
         <span>
           <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a> ·
           <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
@@ -805,221 +256,148 @@
     <div class="footer-inner">
       <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
       <div class="footer-links">
-        <a href="https://overjoyed-thrush-be0.notion.site/Jaime-Alvarez-Senior-4D-Developer-Portfolio-3bdbd76a957481d88aa5dc4713bac07e" target="_blank" rel="noopener noreferrer" data-i18n="footer_notion">Ver versión original en Notion</a>
+        <a href="case-taxizone.html">TaxiZone</a>
+        <a href="case-aml.html">AML &amp; Seguridad</a>
+        <a href="case-pubms.html">PubMS</a>
+        <a href="case-ten.html">TEN</a>
       </div>
     </div>
   </footer>
 
   <script>
-    (function () {
-      const translations = {
-        es: {
-          page_title: "Jaime Alvarez Vasquez — Portafolio | Full Stack & Senior 4D Developer",
-          nav_projects: "Casos de Estudio",
-          nav_expertise: "Especialidades",
-          nav_profile: "Perfil",
-          nav_contact: "Contacto",
-          hero_badge: "Disponible para proyectos · Autónomo desde Portugal (Remoto)",
-          hero_role: "Desarrollador Full Stack Senior & Especialista 4D · Consultor de Software",
-          hero_desc:
-            "Diseño, modernizo, aseguro e integro aplicaciones empresariales críticas para el negocio, con amplia experiencia en desarrollo Full Stack (Node.js, TypeScript, React, Next.js), 4th Dimension (4D), seguridad informática (hacking ético en apps web y móviles), tecnología regulatoria, bases de datos y APIs REST.",
-          cta_email: "Contactar por Email",
-          cta_print: "Imprimir / Guardar PDF",
-          projects_title: "Casos de Estudio Destacados",
-          projects_sub: "Proyectos reales en producción",
-          p1_domain: "Movilidad y Despacho",
-          p1_title: "TaxiZone — Movilidad y Despacho en Tiempo Real",
-          p1_desc:
-            "Ecosistema de movilidad en tiempo real que conecta canales de pasajeros, operación de conductores, zonas geográficas, flujos de despacho y administración del servicio.",
-          p1_link: "Ver caso de estudio completo",
-          p2_domain: "RegTech & Cumplimiento",
-          p2_title: "Clear View Systems — AML, RegTech & Seguridad",
-          p2_desc:
-            "Tecnología regulatoria para identificar, validar, transformar y enviar transacciones financieras (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), junto con evaluaciones de seguridad informática (hacking ético) en aplicaciones web con Angular, backend .NET y sistemas 4th Dimension.",
-          p2_link: "Ver caso de estudio completo",
-          p3_domain: "Modernización ERP",
-          p3_title: "PubMS — Modernización de ERP Industrial",
-          p3_desc:
-            "Modernización de un ERP crítico para la industria gráfica y de impresión, abarcando presupuestos, producción, inventario, envíos, facturación y reportería.",
-          p3_link: "Ver caso de estudio completo",
-          p4_domain: "SaaS Multitenant",
-          p4_title: "A&A Global / TEN — SaaS Daycare & Seguridad",
-          p4_desc:
-            "Plataforma operativa multitenant para centros infantiles que conecta matrículas, asistencia, documentos, facturación, control horario, portal de padres y firmas electrónicas, incluyendo seguridad informática en aplicaciones web y móviles.",
-          p4_link: "Ver caso de estudio completo",
-          exp_title: "Especialidades Técnicas",
-          exp_sub: "Arquitectura, modernización y soporte en producción",
-          exp1_title: "Enterprise 4D",
-          exp1_i3: "Formularios y flujos de negocio",
-          exp1_i4: "Aplicaciones orientadas a datos",
-          exp2_title: "Modernización & Full Stack",
-          exp2_i2: "Modernización de sistemas legacy",
-          exp2_i4: "Migración de datos y entregas incrementales",
-          exp3_title: "Seguridad, Integración y Operación",
-          exp3_i1: "Seguridad informática y hacking ético (Web, Móvil, Angular, .NET, 4D)",
-          exp3_i2: "APIs REST, JSON, XML y tecnología regulatoria (AML / FIU)",
-          exp3_i3: "Depuración avanzada y análisis de causa raíz en producción",
-          exp3_i4: "Docker, VPS Linux y soporte operativo",
-          focus_label: "Enfoque de ingeniería:",
-          focus_text:
-            "preservar los flujos empresariales probados en producción mientras se incorporan accesos modernos a datos, integraciones, validación robusta y arquitectura mantenible.",
-          prof_title: "Perfil Profesional",
-          prof_sub: "Colaboración remota internacional",
-          prof_role_lbl: "Rol",
-          prof_role_val: "Full Stack Senior & Consultor 4D",
-          prof_loc_lbl: "Base y Facturación",
-          prof_loc_val: "Portugal (Autónomo B2B / UE)",
-          prof_mod_lbl: "Modalidad",
-          prof_mod_val: "100% Remoto · Clientes Globales",
-          prof_lang_lbl: "Idiomas",
-          prof_lang_val: "Español (Nativo) · Inglés (Profesional)",
-          contact_title: "Contacto",
-          contact_sub: "Disponible para nuevos proyectos",
-          contact_headline:
-            "Abierto a oportunidades como Desarrollador Full Stack Senior, Especialista 4D y Consultor Autónomo.",
-          footer_notion: "Ver versión original en Notion"
-        },
-        en: {
-          page_title: "Jaime Alvarez Vasquez — Portfolio | Full Stack & Senior 4D Developer",
-          nav_projects: "Case Studies",
-          nav_expertise: "Core Expertise",
-          nav_profile: "Profile",
-          nav_contact: "Contact",
-          hero_badge: "Available for projects · Independent Contractor from Portugal (Remote)",
-          hero_role: "Senior Full Stack & 4D Developer · Software Consultant",
-          hero_desc:
-            "I design, modernize, secure, and integrate business-critical enterprise applications, with deep experience in Full Stack development (Node.js, TypeScript, React, Next.js), 4th Dimension (4D), application security (ethical hacking for web & mobile apps), regulatory technology, databases, and REST APIs.",
-          cta_email: "Email Me",
-          cta_print: "Print / Save PDF",
-          projects_title: "Featured Case Studies",
-          projects_sub: "Production systems & real-world delivery",
-          p1_domain: "Mobility & Dispatch",
-          p1_title: "TaxiZone — Mobility & Dispatch",
-          p1_desc:
-            "Real-time mobility ecosystem connecting passenger channels, driver operations, geographic zones, dispatch workflows, and service administration.",
-          p1_link: "Explore the TaxiZone case study",
-          p2_domain: "RegTech & Compliance",
-          p2_title: "Clear View Systems — AML, RegTech & Security",
-          p2_desc:
-            "Regulatory technology for identifying, validating, transforming, and submitting financial transactions (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), alongside application security assessments (ethical hacking) for Angular web apps, .NET backends, and 4th Dimension systems.",
-          p2_link: "Explore the AML case study",
-          p3_domain: "ERP Modernization",
-          p3_title: "PubMS — ERP Modernization",
-          p3_desc:
-            "Modernization of a business-critical printing ERP spanning estimates, production, inventory, shipping, invoicing, and reporting.",
-          p3_link: "Explore the PubMS case study",
-          p4_domain: "Multi-Tenant SaaS",
-          p4_title: "A&A Global / TEN — Daycare SaaS & Security",
-          p4_desc:
-            "Multi-tenant childcare operations platform connecting enrollment, attendance, documents, invoicing, staff time tracking, parent access, and electronic signatures, including web and mobile application security.",
-          p4_link: "Explore the TEN case study",
-          exp_title: "Core Expertise",
-          exp_sub: "Architecture, modernization, and production support",
-          exp1_title: "Enterprise 4D",
-          exp1_i3: "Forms and business workflows",
-          exp1_i4: "Database-driven applications",
-          exp2_title: "Modernization & Full Stack",
-          exp2_i2: "Legacy-system modernization",
-          exp2_i4: "Data migration & incremental releases",
-          exp3_title: "Security, Integration & Operations",
-          exp3_i1: "Application security & ethical hacking (Web, Mobile, Angular, .NET, 4D)",
-          exp3_i2: "REST APIs, JSON, XML & regulatory tech (AML / FIU)",
-          exp3_i3: "Production debugging & root-cause analysis",
-          exp3_i4: "Docker, Linux VPS & operational support",
-          focus_label: "Engineering focus:",
-          focus_text:
-            "preserving proven enterprise workflows while introducing modern data access, integrations, validation, and maintainable architecture.",
-          prof_title: "Professional Profile",
-          prof_sub: "International remote consulting",
-          prof_role_lbl: "Role",
-          prof_role_val: "Senior Full Stack & 4D Consultant",
-          prof_loc_lbl: "Base & Billing",
-          prof_loc_val: "Portugal (B2B Freelance / EU)",
-          prof_mod_lbl: "Working Model",
-          prof_mod_val: "100% Remote · International Clients",
-          prof_lang_lbl: "Languages",
-          prof_lang_val: "Spanish (Native) · English (Professional)",
-          contact_title: "Contact",
-          contact_sub: "Open to new engagements",
-          contact_headline:
-            "Open to senior Full Stack, 4D development, and independent software consulting opportunities.",
-          footer_notion: "View original Notion page"
-        }
-      };
-
-      const btnEs = document.getElementById("btn-es");
-      const btnEn = document.getElementById("btn-en");
-      const themeBtn = document.getElementById("theme-toggle");
-      const printBtn = document.getElementById("print-btn");
-
-      function applyLanguage(lang) {
-        const dict = translations[lang] || translations.es;
-        document.documentElement.lang = lang;
-        document.title = dict.page_title;
-        document.querySelectorAll("[data-i18n]").forEach(function (el) {
-          const key = el.getAttribute("data-i18n");
-          if (dict[key]) {
-            el.textContent = dict[key];
-          }
-        });
-        btnEs.setAttribute("aria-pressed", lang === "es" ? "true" : "false");
-        btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
-        try {
-          localStorage.setItem("portfolio_lang", lang);
-        } catch (e) {}
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "Jaime Alvarez Vasquez — Portafolio | Full Stack & Senior 4D Developer",
+        nav_projects: "Casos de Estudio",
+        nav_expertise: "Especialidades",
+        nav_profile: "Perfil",
+        nav_contact: "Contacto",
+        hero_badge: "Disponible para proyectos · Remoto desde Portugal",
+        hero_role: "Desarrollador Full Stack Senior & Especialista 4D · Seguridad Informática",
+        hero_desc:
+          "Diseño, modernizo, aseguro e integro aplicaciones empresariales críticas para el negocio, con amplia experiencia en desarrollo Full Stack (Node.js, TypeScript, React, Next.js), 4th Dimension (4D), seguridad informática (hacking ético en apps web y móviles), tecnología regulatoria, bases de datos y APIs REST.",
+        cta_email: "Contactar por Email",
+        cta_print: "Imprimir / Guardar PDF",
+        projects_title: "Casos de Estudio Destacados",
+        projects_sub: "Proyectos reales en producción",
+        p1_domain: "Movilidad y Despacho",
+        p1_title: "TaxiZone — Movilidad y Despacho en Tiempo Real",
+        p1_desc:
+          "Ecosistema de movilidad en tiempo real que conecta canales de pasajeros, operación de conductores, zonas geográficas, flujos de despacho y automatización con IA.",
+        p1_link: "Ver caso de estudio completo",
+        p2_domain: "RegTech & Seguridad",
+        p2_title: "Clear View Systems — AML, RegTech & Seguridad",
+        p2_desc:
+          "Tecnología regulatoria para validar y enviar reportes AML (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), junto con evaluaciones de seguridad informática (hacking ético) en Angular, .NET y 4D.",
+        p2_link: "Ver caso de estudio completo",
+        p3_domain: "Modernización ERP",
+        p3_title: "PubMS — Modernización de ERP Industrial",
+        p3_desc:
+          "Modernización de un ERP crítico para la industria gráfica y de impresión, abarcando presupuestos, producción, inventario, envíos, facturación y reportería.",
+        p3_link: "Ver caso de estudio completo",
+        p4_domain: "SaaS Multitenant & Seguridad",
+        p4_title: "A&A Global / TEN — SaaS Daycare & Seguridad",
+        p4_desc:
+          "Plataforma operativa multitenant para centros infantiles que conecta matrículas, asistencia, documentos, facturación, firmas electrónicas y seguridad en apps web y móviles.",
+        p4_link: "Ver caso de estudio completo",
+        exp_title: "Especialidades Técnicas",
+        exp_sub: "Arquitectura, modernización, seguridad y producción",
+        exp1_title: "Enterprise 4D",
+        exp1_i3: "Formularios y flujos de negocio",
+        exp1_i4: "Aplicaciones orientadas a datos",
+        exp2_title: "Modernización & Full Stack",
+        exp2_i2: "Modernización de sistemas legacy",
+        exp2_i4: "Migración de datos y entregas incrementales",
+        exp3_title: "Seguridad, Integración y Operación",
+        exp3_i1: "Seguridad informática y hacking ético (Web, Móvil, Angular, .NET, 4D)",
+        exp3_i2: "APIs REST, JSON, XML y tecnología regulatoria (AML / FIU)",
+        exp3_i3: "Depuración avanzada y análisis de causa raíz en producción",
+        exp3_i4: "Docker, VPS Linux y soporte operativo",
+        focus_label: "Enfoque de ingeniería:",
+        focus_text:
+          "preservar los flujos empresariales probados en producción mientras se incorporan accesos modernos a datos, integraciones, seguridad y arquitectura mantenible.",
+        prof_title: "Perfil Profesional",
+        prof_sub: "Colaboración remota internacional",
+        prof_role_lbl: "Rol",
+        prof_role_val: "Full Stack Senior & Consultor 4D",
+        prof_edu_lbl: "Formación",
+        prof_edu_val: "Ingeniería Informática (Sistemas)",
+        prof_mod_lbl: "Modalidad",
+        prof_mod_val: "100% Remoto · Clientes Globales",
+        prof_lang_lbl: "Idiomas",
+        prof_lang_val: "Español (Nativo) · Inglés (Profesional)",
+        contact_title: "Contacto",
+        contact_sub: "Disponible para nuevos proyectos",
+        contact_headline:
+          "Abierto a oportunidades como Desarrollador Full Stack Senior, Especialista 4D y Seguridad de Aplicaciones."
+      },
+      en: {
+        page_title: "Jaime Alvarez Vasquez — Portfolio | Full Stack & Senior 4D Developer",
+        nav_projects: "Case Studies",
+        nav_expertise: "Core Expertise",
+        nav_profile: "Profile",
+        nav_contact: "Contact",
+        hero_badge: "Available for projects · Remote from Portugal",
+        hero_role: "Senior Full Stack & 4D Developer · Application Security",
+        hero_desc:
+          "I design, modernize, secure, and integrate business-critical enterprise applications, with deep experience in Full Stack development (Node.js, TypeScript, React, Next.js), 4th Dimension (4D), application security (ethical hacking for web & mobile apps), regulatory technology, databases, and REST APIs.",
+        cta_email: "Email Me",
+        cta_print: "Print / Save PDF",
+        projects_title: "Featured Case Studies",
+        projects_sub: "Production systems & real-world delivery",
+        p1_domain: "Mobility & Dispatch",
+        p1_title: "TaxiZone — Real-Time Mobility & Dispatch",
+        p1_desc:
+          "Real-time mobility ecosystem connecting passenger channels, driver operations, geographic zones, dispatch workflows, and AI automation.",
+        p1_link: "Explore the TaxiZone case study",
+        p2_domain: "RegTech & Security",
+        p2_title: "Clear View Systems — AML, RegTech & Security",
+        p2_desc:
+          "Regulatory technology for validating and submitting AML reports (FINTRAC, Fiji FIU, NZ FIU, AUSTRAC), alongside application security assessments (ethical hacking) for Angular, .NET, and 4D.",
+        p2_link: "Explore the AML case study",
+        p3_domain: "ERP Modernization",
+        p3_title: "PubMS — ERP Modernization",
+        p3_desc:
+          "Modernization of a business-critical printing ERP spanning estimates, production, inventory, shipping, invoicing, and reporting.",
+        p3_link: "Explore the PubMS case study",
+        p4_domain: "Multi-Tenant SaaS & Security",
+        p4_title: "A&A Global / TEN — Daycare SaaS & Security",
+        p4_desc:
+          "Multi-tenant childcare operations platform connecting enrollment, attendance, documents, invoicing, e-signatures, and web/mobile application security.",
+        p4_link: "Explore the TEN case study",
+        exp_title: "Core Expertise",
+        exp_sub: "Architecture, modernization, security, and production support",
+        exp1_title: "Enterprise 4D",
+        exp1_i3: "Forms and business workflows",
+        exp1_i4: "Database-driven applications",
+        exp2_title: "Modernization & Full Stack",
+        exp2_i2: "Legacy-system modernization",
+        exp2_i4: "Data migration & incremental releases",
+        exp3_title: "Security, Integration & Operations",
+        exp3_i1: "Application security & ethical hacking (Web, Mobile, Angular, .NET, 4D)",
+        exp3_i2: "REST APIs, JSON, XML & regulatory tech (AML / FIU)",
+        exp3_i3: "Production debugging & root-cause analysis",
+        exp3_i4: "Docker, Linux VPS & operational support",
+        focus_label: "Engineering focus:",
+        focus_text:
+          "preserving proven enterprise workflows while introducing modern data access, integrations, security, and maintainable architecture.",
+        prof_title: "Professional Profile",
+        prof_sub: "International remote consulting",
+        prof_role_lbl: "Role",
+        prof_role_val: "Senior Full Stack & 4D Consultant",
+        prof_edu_lbl: "Education",
+        prof_edu_val: "B.Sc. Software Engineering (Systems)",
+        prof_mod_lbl: "Working Model",
+        prof_mod_val: "100% Remote · International Clients",
+        prof_lang_lbl: "Languages",
+        prof_lang_val: "Spanish (Native) · English (Professional)",
+        contact_title: "Contact",
+        contact_sub: "Open to new engagements",
+        contact_headline:
+          "Open to senior Full Stack, 4D development, and Application Security consulting opportunities."
       }
-
-      function initLanguage() {
-        const params = new URLSearchParams(window.location.search);
-        const urlLang = params.get("lang");
-        if (urlLang === "en" || urlLang === "es") {
-          applyLanguage(urlLang);
-          return;
-        }
-        try {
-          const saved = localStorage.getItem("portfolio_lang");
-          if (saved === "en" || saved === "es") {
-            applyLanguage(saved);
-            return;
-          }
-        } catch (e) {}
-        applyLanguage("es");
-      }
-
-      function initTheme() {
-        let savedTheme = "auto";
-        try {
-          savedTheme = localStorage.getItem("portfolio_theme") || "auto";
-        } catch (e) {}
-        document.documentElement.setAttribute("data-theme", savedTheme);
-      }
-
-      btnEs.addEventListener("click", function () { applyLanguage("es"); });
-      btnEn.addEventListener("click", function () { applyLanguage("en"); });
-
-      themeBtn.addEventListener("click", function () {
-        const current = document.documentElement.getAttribute("data-theme") || "auto";
-        const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-        let next;
-        if (current === "dark" || (current === "auto" && prefersDark)) {
-          next = "light";
-        } else {
-          next = "dark";
-        }
-        document.documentElement.setAttribute("data-theme", next);
-        try {
-          localStorage.setItem("portfolio_theme", next);
-        } catch (e) {}
-      });
-
-      printBtn.addEventListener("click", function () {
-        window.print();
-      });
-
-      document.getElementById("year").textContent = new Date().getFullYear();
-      initTheme();
-      initLanguage();
-    })();
+    };
   </script>
+  <script src="i18n.js"></script>
 </body>
 </html>

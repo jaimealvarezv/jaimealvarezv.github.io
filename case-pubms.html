@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PubMS (Liberty Press) — Modernización ERP | Jaime Alvarez Vasquez</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html#projects" data-i18n="nav_back">← Portafolio</a>
+        <a href="#overview" data-i18n="nav_overview">Resumen</a>
+        <a href="#architecture" data-i18n="nav_arch">Arquitectura</a>
+        <a href="#contribution" data-i18n="nav_contrib">Contribución</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <a href="index.html" class="breadcrumb" data-i18n="back_home">← Volver al Portafolio</a>
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Caso de Estudio · Modernización de ERP Industrial</span>
+      </div>
+      <h1 data-i18n="title">PubMS (Liberty Press) — Modernización de ERP</h1>
+      <p class="hero-desc" data-i18n="subtitle">
+        Iniciativa de modernización a largo plazo para un ERP crítico de la industria gráfica y de impresión, conectando presupuestos, órdenes de producción, inventario, control de tiempos, compras, envíos, facturación y reportería de costos.
+      </p>
+      <div class="tags">
+        <span class="tag">4th Dimension (4D)</span>
+        <span class="tag">MariaDB / MySQL</span>
+        <span class="tag">Node.js &amp; Express</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">PM2</span>
+        <span class="tag">XML / JSON</span>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="section-header">
+        <h2 data-i18n="ov_title">Resumen y Reto Técnico</h2>
+        <span class="section-subtitle" data-i18n="ov_sub">Continuidad operativa sin interrupciones</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="ov_c1_t">Visión del Proyecto</h3>
+          <p data-i18n="ov_c1_p">
+            PubMS evolucionó desde una aplicación tradicional en 4D hacia una arquitectura híbrida que preserva los flujos de negocio consolidados mientras incorpora persistencia relacional en MariaDB y una capa controlada de integración mediante APIs REST.
+          </p>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="ov_c2_t">El Desafío</h3>
+          <p data-i18n="ov_c2_p">
+            Migrar datos operativos hacia MariaDB sin interrumpir la operación diaria, sanitizar caracteres problemáticos (apóstrofes y caracteres de control) en textos largos, y diagnosticar incidencias de validación, timestamps e integraciones persistentes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="section-header">
+        <h2 data-i18n="arch_title">Arquitectura de Solución</h2>
+        <span class="section-subtitle" data-i18n="arch_sub">Arquitectura híbrida 4D + MariaDB + Node.js</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="a1_t">Capa Desktop &amp; Reglas (4D)</h3>
+          <p data-i18n="a1_p">
+            4th Dimension provee la interfaz operativa, reglas de negocio, formularios, métodos, triggers y eventos de base de datos para producción, ventas, envíos y facturación.
+          </p>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="a2_t">Persistencia e Integración (MariaDB + Node.js)</h3>
+          <p data-i18n="a2_p">
+            MariaDB almacena los datos operativos relacionales mientras Node.js/Express (gestionado con PM2 y monitoreo de salud) expone APIs REST para intercambio de presupuestos, órdenes de trabajo y sanitización de texto.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contribution">
+      <div class="section-header">
+        <h2 data-i18n="contrib_title">Mi Contribución y Valor Entregado</h2>
+        <span class="section-subtitle" data-i18n="contrib_sub">Modernización incremental en producción</span>
+      </div>
+      <div class="grid-3">
+        <div class="card-static">
+          <h3 data-i18n="c1_t">Ingeniería 4D y Migración</h3>
+          <ul>
+            <li data-i18n="c1_1">Desarrollo y mantenimiento de métodos, formularios, triggers y eventos en 4D.</li>
+            <li data-i18n="c1_2">Actualizaciones controladas de versión 4D y migración operativa de datos a MariaDB/MySQL.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c2_t">APIs REST y Calidad de Datos</h3>
+          <ul>
+            <li data-i18n="c2_1">Construcción y mantenimiento de API REST en Node.js/Express para presupuestos y job tickets.</li>
+            <li data-i18n="c2_2">Sanitización de caracteres especiales y no imprimibles en campos de texto largo.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c3_t">Capacidades y Soporte</h3>
+          <ul>
+            <li data-i18n="c3_1">Presupuestos, inventario, compras, envíos, facturación, tarjetas de tiempo y rentabilidad.</li>
+            <li data-i18n="c3_2">Entregas incrementales, control de privilegios por rol y soporte continuo en producción.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong data-i18n="conf_lbl">Aviso de confidencialidad:</strong>
+        <span data-i18n="conf_txt">Se describe la arquitectura general del ERP omitiendo datos de clientes, precios reales, credenciales y configuraciones internas.</span>
+      </div>
+
+      <div class="case-nav">
+        <a class="btn" href="case-aml.html" data-i18n="nav_prev">← Anterior: Clear View Systems</a>
+        <a class="btn btn-primary" href="case-ten.html" data-i18n="nav_next">Siguiente: A&amp;A Global / TEN →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "PubMS (Liberty Press) — Modernización ERP | Jaime Alvarez Vasquez",
+        nav_back: "← Portafolio",
+        nav_overview: "Resumen",
+        nav_arch: "Arquitectura",
+        nav_contrib: "Contribución",
+        back_home: "← Volver al Portafolio",
+        badge: "Caso de Estudio · Modernización de ERP Industrial",
+        title: "PubMS (Liberty Press) — Modernización de ERP",
+        subtitle: "Iniciativa de modernización a largo plazo para un ERP crítico de la industria gráfica y de impresión, conectando presupuestos, órdenes de producción, inventario, control de tiempos, compras, envíos, facturación y reportería de costos.",
+        ov_title: "Resumen y Reto Técnico",
+        ov_sub: "Continuidad operativa sin interrupciones",
+        ov_c1_t: "Visión del Proyecto",
+        ov_c1_p: "PubMS evolucionó desde una aplicación tradicional en 4D hacia una arquitectura híbrida que preserva los flujos de negocio consolidados mientras incorpora persistencia relacional en MariaDB y una capa controlada de integración mediante APIs REST.",
+        ov_c2_t: "El Desafío",
+        ov_c2_p: "Migrar datos operativos hacia MariaDB sin interrumpir la operación diaria, sanitizar caracteres problemáticos (apóstrofes y caracteres de control) en textos largos, y diagnosticar incidencias de validación, timestamps e integraciones persistentes.",
+        arch_title: "Arquitectura de Solución",
+        arch_sub: "Arquitectura híbrida 4D + MariaDB + Node.js",
+        a1_t: "Capa Desktop & Reglas (4D)",
+        a1_p: "4th Dimension provee la interfaz operativa, reglas de negocio, formularios, métodos, triggers y eventos de base de datos para producción, ventas, envíos y facturación.",
+        a2_t: "Persistencia e Integración (MariaDB + Node.js)",
+        a2_p: "MariaDB almacena los datos operativos relacionales mientras Node.js/Express (gestionado con PM2 y monitoreo de salud) expone APIs REST para intercambio de presupuestos, órdenes de trabajo y sanitización de texto.",
+        contrib_title: "Mi Contribución y Valor Entregado",
+        contrib_sub: "Modernización incremental en producción",
+        c1_t: "Ingeniería 4D y Migración",
+        c1_1: "Desarrollo y mantenimiento de métodos, formularios, triggers y eventos en 4D.",
+        c1_2: "Actualizaciones controladas de versión 4D y migración operativa de datos a MariaDB/MySQL.",
+        c2_t: "APIs REST y Calidad de Datos",
+        c2_1: "Construcción y mantenimiento de API REST en Node.js/Express para presupuestos y job tickets.",
+        c2_2: "Sanitización de caracteres especiales y no imprimibles en campos de texto largo.",
+        c3_t: "Capacidades y Soporte",
+        c3_1: "Presupuestos, inventario, compras, envíos, facturación, tarjetas de tiempo y rentabilidad.",
+        c3_2: "Entregas incrementales, control de privilegios por rol y soporte continuo en producción.",
+        conf_lbl: "Aviso de confidencialidad:",
+        conf_txt: "Se describe la arquitectura general del ERP omitiendo datos de clientes, precios reales, credenciales y configuraciones internas.",
+        nav_prev: "← Anterior: Clear View Systems",
+        nav_next: "Siguiente: A&A Global / TEN →"
+      },
+      en: {
+        page_title: "PubMS (Liberty Press) — ERP Modernization | Jaime Alvarez Vasquez",
+        nav_back: "← Portfolio",
+        nav_overview: "Overview",
+        nav_arch: "Architecture",
+        nav_contrib: "Contribution",
+        back_home: "← Back to Portfolio",
+        badge: "Case Study · Industrial ERP Modernization",
+        title: "PubMS (Liberty Press) — ERP Modernization",
+        subtitle: "A long-term modernization initiative for a business-critical printing ERP supporting estimating, print production, inventory, time tracking, purchasing, shipping, invoicing, and operational reporting.",
+        ov_title: "Overview & Technical Challenge",
+        ov_sub: "Operational continuity without disruption",
+        ov_c1_t: "Project Overview",
+        ov_c1_p: "PubMS evolved from a traditional 4D application into a hybrid architecture preserving established workflows while introducing relational persistence in MariaDB and a controlled REST API integration layer.",
+        ov_c2_t: "The Challenge",
+        ov_c2_p: "Moving operational data toward MariaDB without disrupting daily operations, sanitizing problematic characters (apostrophes, control chars) in long text fields, and debugging validation, timestamp, and persistent connection issues.",
+        arch_title: "Solution Architecture",
+        arch_sub: "Hybrid 4D + MariaDB + Node.js architecture",
+        a1_t: "Desktop & Business Rules (4D)",
+        a1_p: "4th Dimension provides the desktop interface, business rules, forms, methods, triggers, and database events across production, sales, shipping, and invoicing.",
+        a2_t: "Persistence & Integration (MariaDB + Node.js)",
+        a2_p: "MariaDB stores relational operational data while Node.js/Express (managed by PM2 with health monitoring) provides a REST API layer for estimate/job-ticket exchange and text sanitization.",
+        contrib_title: "My Contribution & Value Delivered",
+        contrib_sub: "Incremental modernization in production",
+        c1_t: "4D Engineering & Migration",
+        c1_1: "Developing and maintaining 4D methods, forms, triggers, and database events.",
+        c1_2: "Controlled 4D version upgrades and operational data migration to MariaDB/MySQL.",
+        c2_t: "REST APIs & Data Quality",
+        c2_1: "Building and maintaining a Node.js/Express REST API for estimates and job tickets.",
+        c2_2: "Input sanitization for apostrophes and non-printable characters in long text fields.",
+        c3_t: "Capabilities & Support",
+        c3_1: "Estimating, inventory, purchasing, shipping, invoicing, time cards, and job profitability.",
+        c3_2: "Incremental releases, role-based access privileges, and ongoing production support.",
+        conf_lbl: "Confidentiality Notice:",
+        conf_txt: "This case study outlines the ERP architecture while omitting client data, real pricing, credentials, and internal configurations.",
+        nav_prev: "← Previous: Clear View Systems",
+        nav_next: "Next: A&A Global / TEN →"
+      }
+    };
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TaxiZone — Caso de Estudio | Jaime Alvarez Vasquez</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html#projects" data-i18n="nav_back">← Portafolio</a>
+        <a href="#overview" data-i18n="nav_overview">Resumen</a>
+        <a href="#architecture" data-i18n="nav_arch">Arquitectura</a>
+        <a href="#contribution" data-i18n="nav_contrib">Contribución</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <a href="index.html" class="breadcrumb" data-i18n="back_home">← Volver al Portafolio</a>
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Caso de Estudio · Movilidad y Despacho en Tiempo Real</span>
+      </div>
+      <h1 data-i18n="title">TaxiZone — Ecosistema de Movilidad y Despacho</h1>
+      <p class="hero-desc" data-i18n="subtitle">
+        Ecosistema distribuido de despacho de taxis y gestión de movilidad en producción (Colombia) que coordina aplicaciones móviles, APIs REST, geolocalización, colas por zonas geográficas, paneles operativos y asistentes de IA.
+      </p>
+      <div class="tags">
+        <span class="tag">Laravel 11</span>
+        <span class="tag">CakePHP 5</span>
+        <span class="tag">Node.js / Express</span>
+        <span class="tag">Flutter 3.7 (BLoC)</span>
+        <span class="tag">React 18 / Next.js 15</span>
+        <span class="tag">FastAPI / Gemini AI</span>
+        <span class="tag">Qdrant / n8n</span>
+        <span class="tag">MySQL / Redis / Docker</span>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="section-header">
+        <h2 data-i18n="ov_title">Resumen y Reto de Ingeniería</h2>
+        <span class="section-subtitle" data-i18n="ov_sub">Estado distribuido en tiempo real</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="ov_c1_t">Visión del Ecosistema</h3>
+          <p data-i18n="ov_c1_p">
+            TaxiZone conecta pasajeros, conductores, empresas de transporte y operadores de despacho a través de múltiples aplicaciones independientes que comparten estado operativo mediante APIs y una base de datos MySQL central.
+          </p>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="ov_c2_t">El Desafío Técnico</h3>
+          <p data-i18n="ov_c2_p">
+            Coordinar transiciones de estado consistentes sin condiciones de carrera ni asignaciones duplicadas entre un monolito CakePHP legacy, servicios modernos en Laravel/Node.js, la app Flutter en segundo plano, polígonos GeoJSON y flujos conversacionales en WhatsApp/Telegram.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="section-header">
+        <h2 data-i18n="arch_title">Arquitectura del Ecosistema</h2>
+        <span class="section-subtitle" data-i18n="arch_sub">Aplicaciones, datos e infraestructura</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="th_app">Componente</th>
+              <th data-i18n="th_tech">Tecnología</th>
+              <th data-i18n="th_purpose">Propósito</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Admin Panel</td>
+              <td>Laravel 11, Blade, MySQL, Redis</td>
+              <td data-i18n="row_admin">Operaciones, despacho, conductores, zonas, pagos, documentos y plantillas WhatsApp</td>
+            </tr>
+            <tr>
+              <td>Legacy Backend (HireMe)</td>
+              <td>CakePHP 5, Apache, MySQL</td>
+              <td data-i18n="row_cake">API central para apps móviles, viajes, conductores y autenticación legacy</td>
+            </tr>
+            <tr>
+              <td>Mobile &amp; Acopios APIs</td>
+              <td>Node.js 18, Express, Prisma</td>
+              <td data-i18n="row_node">APIs REST para app móvil, gestión de acopios y web pública</td>
+            </tr>
+            <tr>
+              <td>Driver App &amp; Supervisor</td>
+              <td>Flutter 3.7 (BLoC, FCM) · React 18</td>
+              <td data-i18n="row_flutter">App de conductores con ubicación en segundo plano y panel de monitoreo en tiempo real</td>
+            </tr>
+            <tr>
+              <td>AI Bot &amp; Automation</td>
+              <td>Python FastAPI, Gemini 2.5, Qdrant, n8n</td>
+              <td data-i18n="row_ai">Creación de servicios por WhatsApp/Telegram, STT/TTS y base de conocimiento RAG</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contribution">
+      <div class="section-header">
+        <h2 data-i18n="contrib_title">Mi Contribución Técnica</h2>
+        <span class="section-subtitle" data-i18n="contrib_sub">Backend, móvil, IA y operaciones</span>
+      </div>
+      <div class="grid-3">
+        <div class="card-static">
+          <h3 data-i18n="c1_t">Motor de Despacho y Zonas</h3>
+          <ul>
+            <li data-i18n="c1_1">Detección de polígonos GeoJSON (algoritmo Ray Casting) y cálculo de área en km².</li>
+            <li data-i18n="c1_2">Despacho por colas FIFO en acopios y por proximidad (Haversine) con timeouts y reasignación automática.</li>
+            <li data-i18n="c1_3">Servicios especiales en bucle con detección de conflictos (ProcessSpecialService) y ACL multi-empresa.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c2_t">App Flutter y Notificaciones</h3>
+          <ul>
+            <li data-i18n="c2_1">Arquitectura BLoC para colas, ofertas, billetera e historial con ejecución en segundo plano y overlay.</li>
+            <li data-i18n="c2_2">Optimización de Push Notifications (Android, iOS nativo y FCM) con pool HTTP paralelo y caché de payloads.</li>
+            <li data-i18n="c2_3">Pipeline de cumplimiento documental (3 niveles de imagen) y control de saldo (d_wallet).</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="c3_t">IA, Mensajería y DevOps</h3>
+          <ul>
+            <li data-i18n="c3_1">Asistente con Gemini 2.5 Flash (NLP, STT/TTS) y RAG con Qdrant para WhatsApp y Telegram.</li>
+            <li data-i18n="c3_2">Orquestación con Docker Compose, PM2 para workers de colas, Dokploy + Traefik y GitLab CI.</li>
+            <li data-i18n="c3_3">Caché de Google Maps y migraciones compatibles con la base legacy CakePHP.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong data-i18n="conf_lbl">Aviso de confidencialidad:</strong>
+        <span data-i18n="conf_txt">Este caso de estudio describe arquitectura y capacidades técnicas a alto nivel omitiendo credenciales, endpoints internos y datos operativos de clientes.</span>
+      </div>
+
+      <div class="case-nav">
+        <a class="btn" href="index.html" data-i18n="nav_all">← Todos los casos</a>
+        <a class="btn btn-primary" href="case-aml.html" data-i18n="nav_next">Siguiente: Clear View Systems (AML &amp; Seguridad) →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "TaxiZone — Caso de Estudio | Jaime Alvarez Vasquez",
+        nav_back: "← Portafolio",
+        nav_overview: "Resumen",
+        nav_arch: "Arquitectura",
+        nav_contrib: "Contribución",
+        back_home: "← Volver al Portafolio",
+        badge: "Caso de Estudio · Movilidad y Despacho en Tiempo Real",
+        title: "TaxiZone — Ecosistema de Movilidad y Despacho",
+        subtitle: "Ecosistema distribuido de despacho de taxis y gestión de movilidad en producción (Colombia) que coordina aplicaciones móviles, APIs REST, geolocalización, colas por zonas geográficas, paneles operativos y asistentes de IA.",
+        ov_title: "Resumen y Reto de Ingeniería",
+        ov_sub: "Estado distribuido en tiempo real",
+        ov_c1_t: "Visión del Ecosistema",
+        ov_c1_p: "TaxiZone conecta pasajeros, conductores, empresas de transporte y operadores de despacho a través de múltiples aplicaciones independientes que comparten estado operativo mediante APIs y una base de datos MySQL central.",
+        ov_c2_t: "El Desafío Técnico",
+        ov_c2_p: "Coordinar transiciones de estado consistentes sin condiciones de carrera ni asignaciones duplicadas entre un monolito CakePHP legacy, servicios modernos en Laravel/Node.js, la app Flutter en segundo plano, polígonos GeoJSON y flujos conversacionales en WhatsApp/Telegram.",
+        arch_title: "Arquitectura del Ecosistema",
+        arch_sub: "Aplicaciones, datos e infraestructura",
+        th_app: "Componente",
+        th_tech: "Tecnología",
+        th_purpose: "Propósito",
+        row_admin: "Operaciones, despacho, conductores, zonas, pagos, documentos y plantillas WhatsApp",
+        row_cake: "API central para apps móviles, viajes, conductores y autenticación legacy",
+        row_node: "APIs REST para app móvil, gestión de acopios y web pública",
+        row_flutter: "App de conductores con ubicación en segundo plano y panel de monitoreo en tiempo real",
+        row_ai: "Creación de servicios por WhatsApp/Telegram, STT/TTS y base de conocimiento RAG",
+        contrib_title: "Mi Contribución Técnica",
+        contrib_sub: "Backend, móvil, IA y operaciones",
+        c1_t: "Motor de Despacho y Zonas",
+        c1_1: "Detección de polígonos GeoJSON (algoritmo Ray Casting) y cálculo de área en km².",
+        c1_2: "Despacho por colas FIFO en acopios y por proximidad (Haversine) con timeouts y reasignación automática.",
+        c1_3: "Servicios especiales en bucle con detección de conflictos (ProcessSpecialService) y ACL multi-empresa.",
+        c2_t: "App Flutter y Notificaciones",
+        c2_1: "Arquitectura BLoC para colas, ofertas, billetera e historial con ejecución en segundo plano y overlay.",
+        c2_2: "Optimización de Push Notifications (Android, iOS nativo y FCM) con pool HTTP paralelo y caché de payloads.",
+        c2_3: "Pipeline de cumplimiento documental (3 niveles de imagen) y control de saldo (d_wallet).",
+        c3_t: "IA, Mensajería y DevOps",
+        c3_1: "Asistente con Gemini 2.5 Flash (NLP, STT/TTS) y RAG con Qdrant para WhatsApp y Telegram.",
+        c3_2: "Orquestación con Docker Compose, PM2 para workers de colas, Dokploy + Traefik y GitLab CI.",
+        c3_3: "Caché de Google Maps y migraciones compatibles con la base legacy CakePHP.",
+        conf_lbl: "Aviso de confidencialidad:",
+        conf_txt: "Este caso de estudio describe arquitectura y capacidades técnicas a alto nivel omitiendo credenciales, endpoints internos y datos operativos de clientes.",
+        nav_all: "← Todos los casos",
+        nav_next: "Siguiente: Clear View Systems (AML & Seguridad) →"
+      },
+      en: {
+        page_title: "TaxiZone — Case Study | Jaime Alvarez Vasquez",
+        nav_back: "← Portfolio",
+        nav_overview: "Overview",
+        nav_arch: "Architecture",
+        nav_contrib: "Contribution",
+        back_home: "← Back to Portfolio",
+        badge: "Case Study · Real-Time Mobility & Dispatch",
+        title: "TaxiZone — Real-Time Mobility & Dispatch Ecosystem",
+        subtitle: "Distributed taxi dispatch and mobility management ecosystem in production (Colombia), coordinating mobile apps, REST APIs, geolocation, zone-based queuing, operations panels, and AI assistants.",
+        ov_title: "Overview & Engineering Challenge",
+        ov_sub: "Distributed real-time state",
+        ov_c1_t: "Ecosystem Overview",
+        ov_c1_p: "TaxiZone connects passengers, drivers, transport companies, and dispatch operators across multiple independent applications sharing operational state via APIs and a central MySQL database.",
+        ov_c2_t: "The Engineering Challenge",
+        ov_c2_p: "Coordinating consistent state transitions without race conditions or duplicate assignments across a legacy CakePHP monolith, modern Laravel/Node.js services, a background Flutter app, GeoJSON polygons, and WhatsApp/Telegram conversational flows.",
+        arch_title: "Ecosystem Architecture",
+        arch_sub: "Applications, data, and infrastructure",
+        th_app: "Component",
+        th_tech: "Technology",
+        th_purpose: "Purpose",
+        row_admin: "Operations, dispatch, driver management, zones, payments, documents, WhatsApp templates",
+        row_cake: "Core API serving mobile apps, trips, drivers, and legacy authentication",
+        row_node: "REST APIs for mobile apps, queue-point (acopio) management, and public web",
+        row_flutter: "Driver app with background geolocation and real-time trip monitoring panel",
+        row_ai: "WhatsApp/Telegram service creation, STT/TTS, and RAG knowledge base",
+        contrib_title: "My Technical Contribution",
+        contrib_sub: "Backend, mobile, AI, and operations",
+        c1_t: "Dispatch Engine & Zones",
+        c1_1: "GeoJSON polygon point-in-zone detection (Ray Casting algorithm) and area calculation in km².",
+        c1_2: "FIFO zone queuing and proximity-based dispatch (Haversine) with timeouts and automated reassignment.",
+        c1_3: "Loop-based special services with conflict detection (ProcessSpecialService) and multi-company ACL.",
+        c2_t: "Flutter App & Notifications",
+        c2_1: "BLoC architecture for queues, offers, wallet, and history with background service and overlay window.",
+        c2_2: "Push notification optimization (Android, native iOS, FCM) with parallel HTTP pool and payload caching.",
+        c2_3: "3-tier document compliance image pipeline and wallet balance enforcement (d_wallet).",
+        c3_t: "AI, Messaging & DevOps",
+        c3_1: "Gemini 2.5 Flash assistant (NLP, STT/TTS) and Qdrant RAG for WhatsApp and Telegram.",
+        c3_2: "Docker Compose orchestration, PM2 queue workers, Dokploy + Traefik, and GitLab CI.",
+        c3_3: "Google Maps caching and backward-compatible schema migrations with legacy CakePHP.",
+        conf_lbl: "Confidentiality Notice:",
+        conf_txt: "This case study describes high-level architecture and technical capabilities while omitting credentials, internal endpoints, and client operational data.",
+        nav_all: "← All Case Studies",
+        nav_next: "Next: Clear View Systems (AML & Security) →"
+      }
+    };
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>
