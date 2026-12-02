@@ -5,7 +5,7 @@
   const themeBtn = document.getElementById("theme-toggle");
   const printBtn = document.getElementById("print-btn");
 
-  function applyLanguage(lang) {
+  function applyLanguage(lang, saveChoice) {
     const dict = (window.PAGE_TRANSLATIONS && window.PAGE_TRANSLATIONS[lang]) ||
                  (window.PAGE_TRANSLATIONS && window.PAGE_TRANSLATIONS.es);
     if (!dict) return;
@@ -26,26 +26,42 @@
     if (btnEn) btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     if (btnPt) btnPt.setAttribute("aria-pressed", lang === "pt" ? "true" : "false");
 
-    try {
-      localStorage.setItem("portfolio_lang", lang);
-    } catch (e) {}
+    if (saveChoice) {
+      try {
+        localStorage.setItem("portfolio_lang", lang);
+      } catch (e) {}
+    }
+  }
+
+  function detectBrowserLanguage() {
+    const list = (navigator.languages && navigator.languages.length)
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || "es"];
+
+    for (let i = 0; i < list.length; i++) {
+      const code = String(list[i] || "").toLowerCase().slice(0, 2);
+      if (code === "pt" || code === "en" || code === "es") {
+        return code;
+      }
+    }
+    return "en";
   }
 
   function initLanguage() {
     const params = new URLSearchParams(window.location.search);
     const urlLang = params.get("lang");
     if (urlLang === "en" || urlLang === "es" || urlLang === "pt") {
-      applyLanguage(urlLang);
+      applyLanguage(urlLang, false);
       return;
     }
     try {
       const saved = localStorage.getItem("portfolio_lang");
       if (saved === "en" || saved === "es" || saved === "pt") {
-        applyLanguage(saved);
+        applyLanguage(saved, false);
         return;
       }
     } catch (e) {}
-    applyLanguage("es");
+    applyLanguage(detectBrowserLanguage(), false);
   }
 
   function initTheme() {
@@ -56,9 +72,9 @@
     document.documentElement.setAttribute("data-theme", savedTheme);
   }
 
-  if (btnEs) btnEs.addEventListener("click", function () { applyLanguage("es"); });
-  if (btnEn) btnEn.addEventListener("click", function () { applyLanguage("en"); });
-  if (btnPt) btnPt.addEventListener("click", function () { applyLanguage("pt"); });
+  if (btnEs) btnEs.addEventListener("click", function () { applyLanguage("es", true); });
+  if (btnEn) btnEn.addEventListener("click", function () { applyLanguage("en", true); });
+  if (btnPt) btnPt.addEventListener("click", function () { applyLanguage("pt", true); });
 
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {
