@@ -81,6 +81,38 @@
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Optional screenshot lightbox
+  document.addEventListener("click", function (e) {
+    const thumb = e.target.closest("[data-lightbox-img]");
+    if (!thumb) return;
+    let dlg = document.getElementById("shot-lightbox");
+    if (!dlg) {
+      dlg = document.createElement("dialog");
+      dlg.id = "shot-lightbox";
+      dlg.className = "lightbox";
+      dlg.innerHTML =
+        '<div class="lightbox-head">' +
+          '<span class="lightbox-title" id="lb-title"></span>' +
+          '<button type="button" class="icon-btn" id="lb-close" aria-label="Close">✕</button>' +
+        '</div>' +
+        '<img class="lightbox-img" id="lb-img" alt="" />';
+      document.body.appendChild(dlg);
+      dlg.querySelector("#lb-close").addEventListener("click", function () { dlg.close(); });
+      dlg.addEventListener("click", function (ev) { if (ev.target === dlg) dlg.close(); });
+    }
+    const imgSrc = thumb.getAttribute("data-lightbox-img");
+    const caption = thumb.getAttribute("data-lightbox-title") || "";
+    dlg.querySelector("#lb-title").textContent = caption;
+    const lbImg = dlg.querySelector("#lb-img");
+    lbImg.src = imgSrc;
+    lbImg.alt = caption;
+    if (typeof dlg.showModal === "function") {
+      dlg.showModal();
+    } else {
+      window.open(imgSrc, "_blank");
+    }
+  });
+
   initTheme();
   initLanguage();
 })();

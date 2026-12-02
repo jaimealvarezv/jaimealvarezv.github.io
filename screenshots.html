@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Capturas de Proyectos — Portafolio | Jaime Alvarez Vasquez</title>
+  <meta name="description" content="Capturas de pantalla anonimizadas y explicadas de los proyectos en producción de Jaime Alvarez Vasquez." />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="nav_back">← Portafolio</a>
+        <a href="#taxizone">TaxiZone</a>
+        <a href="#aml">Clear View / AML</a>
+        <a href="#pubms">PubMS</a>
+        <a href="#ten">A&amp;A / TEN</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" id="btn-pt" aria-pressed="false">PT</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <a href="index.html" class="breadcrumb" data-i18n="back_home">← Volver al Portafolio</a>
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Galería Técnica · Pantallas Anonimizadas en Producción</span>
+      </div>
+      <h1 data-i18n="title">Capturas de Proyectos</h1>
+      <p class="hero-desc" data-i18n="subtitle">
+        Selección de interfaces, módulos operativos, flujos regulatorios y paneles administrativos anonimizados. Haz clic en cualquier captura para ampliarla.
+      </p>
+    </section>
+
+    <!-- TaxiZone -->
+    <section id="taxizone">
+      <div class="section-header">
+        <h2>TaxiZone — Movilidad &amp; Despacho</h2>
+        <a href="case-taxizone.html" class="section-subtitle" data-i18n="view_proj">Ver arquitectura completa →</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-01-public-services.svg" data-lightbox-title="TaxiZone — Experiencia de Servicios Públicos">
+            <img src="assets/screens/taxizone-01-public-services.svg" alt="TaxiZone Public Services" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz1_t">Experiencia de Servicios Públicos</strong>
+            <span data-i18n="tz1_d">Portal web de solicitud de servicios conectado al motor de despacho en tiempo real y geocodificación.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-02-landing.svg" data-lightbox-title="TaxiZone — Landing de Movilidad">
+            <img src="assets/screens/taxizone-02-landing.svg" alt="TaxiZone Landing" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz2_t">Landing de Movilidad para Pasajeros</strong>
+            <span data-i18n="tz2_d">Página pública de captación y acceso multicanal para usuarios y empresas aliadas.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-03-whatsapp.svg" data-lightbox-title="TaxiZone — Solicitud Asistida por WhatsApp">
+            <img src="assets/screens/taxizone-03-whatsapp.svg" alt="TaxiZone WhatsApp" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz3_t">Solicitud de Servicio Asistida por WhatsApp</strong>
+            <span data-i18n="tz3_d">Flujo conversacional automatizado (FastAPI + Gemini + RAG) con validación de dirección y creación directa de viaje.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-04-zones.svg" data-lightbox-title="TaxiZone — Gestión de Zonas Geográficas">
+            <img src="assets/screens/taxizone-04-zones.svg" alt="TaxiZone Zones" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz4_t">Gestión de Zonas Geográficas (Polígonos GeoJSON)</strong>
+            <span data-i18n="tz4_d">Definición de polígonos de acopios con detección Ray Casting y cálculo de área para colas FIFO.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-05-driver.svg" data-lightbox-title="TaxiZone — Administración y Cumplimiento de Conductores">
+            <img src="assets/screens/taxizone-05-driver.svg" alt="TaxiZone Driver Admin" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz5_t">Administración y Cumplimiento de Conductores</strong>
+            <span data-i18n="tz5_d">Control de habilitación, verificación documental, billetera (d_wallet) y sanciones automáticas.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/taxizone-06-services.svg" data-lightbox-title="TaxiZone — Supervisión de Servicios y Ciclo de Vida">
+            <img src="assets/screens/taxizone-06-services.svg" alt="TaxiZone Services" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tz6_t">Supervisión Operativa de Servicios</strong>
+            <span data-i18n="tz6_d">Monitoreo en tiempo real de estados de asignación, timeouts, reasignaciones y auditoría de eventos.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- AML / Clear View Systems -->
+    <section id="aml">
+      <div class="section-header">
+        <h2>Clear View Systems — AML &amp; RegTech</h2>
+        <a href="case-aml.html" class="section-subtitle" data-i18n="view_proj">Ver arquitectura completa →</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/aml-01-invoices.svg" data-lightbox-title="AML — Lista de Facturas Operativas">
+            <img src="assets/screens/aml-01-invoices.svg" alt="AML Operational Invoices" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="am1_t">Lista de Facturas Operativas</strong>
+            <span data-i18n="am1_d">Revisión y clasificación inicial de transacciones de cambio de divisas elegibles para cumplimiento AML.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/aml-02-reportable.svg" data-lightbox-title="AML — Facturas Reportables (FINTRAC)">
+            <img src="assets/screens/aml-02-reportable.svg" alt="AML Reportable" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="am2_t">Facturas Reportables (FINTRAC / FIUs)</strong>
+            <span data-i18n="am2_d">Filtros de agregación por umbrales legales (EFTI, EFTO, LCTR, STR) y revisión de alertas de riesgo.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/aml-03-config.svg" data-lightbox-title="AML — Configuración Regulatoria">
+            <img src="assets/screens/aml-03-config.svg" alt="AML Config" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="am3_t">Configuración de Integración Regulatoria</strong>
+            <span data-i18n="am3_d">Parámetros operativos, modos de prueba/producción y conectividad segura con autoridades gubernamentales.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/aml-04-payload.svg" data-lightbox-title="AML — Carga de Envío Regulatorio">
+            <img src="assets/screens/aml-04-payload.svg" alt="AML Payload" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="am4_t">Carga de Envío Regulatorio Generada</strong>
+            <span data-i18n="am4_d">Lote JSON/XML validado y generado en ~2 s (antes 20–30 min manuales) para envío electrónico vía API REST.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PubMS -->
+    <section id="pubms">
+      <div class="section-header">
+        <h2>PubMS (Liberty Press) — Modernización ERP</h2>
+        <a href="case-pubms.html" class="section-subtitle" data-i18n="view_proj">Ver arquitectura completa →</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/pubms-01-estimate.svg" data-lightbox-title="PubMS — Creación de Presupuestos">
+            <img src="assets/screens/pubms-01-estimate.svg" alt="PubMS Estimate" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="pb1_t">Creación de Presupuestos (Información General)</strong>
+            <span data-i18n="pb1_d">Captura de especificaciones de cliente, cantidades y parámetros de impresión integrados con MySQL.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/pubms-02-prepress.svg" data-lightbox-title="PubMS — Operaciones de Preprensa">
+            <img src="assets/screens/pubms-02-prepress.svg" alt="PubMS Prepress" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="pb2_t">Operaciones de Preprensa y Producción</strong>
+            <span data-i18n="pb2_d">Cálculo de materiales, tiempos de prensa y órdenes de trabajo sincronizadas vía API Node.js/Express.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/pubms-03-timecard.svg" data-lightbox-title="PubMS — Registro de Tiempos de Personal">
+            <img src="assets/screens/pubms-03-timecard.svg" alt="PubMS Timecard" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="pb3_t">Registro de Tiempos (Time-Cards)</strong>
+            <span data-i18n="pb3_d">Control de horas trabajadas por máquina y orden de producción para cálculo de eficiencia y costos.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/pubms-04-report.svg" data-lightbox-title="PubMS — Reporte de Presupuesto">
+            <img src="assets/screens/pubms-04-report.svg" alt="PubMS Report" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="pb4_t">Reporte de Presupuesto y Rentabilidad</strong>
+            <span data-i18n="pb4_d">Reportería operativa consolidada tras la migración de InterSystems Caché a MySQL.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TEN / A&A Global -->
+    <section id="ten">
+      <div class="section-header">
+        <h2>A&amp;A Global Creations / TEN — SaaS Daycare</h2>
+        <a href="case-ten.html" class="section-subtitle" data-i18n="view_proj">Ver arquitectura completa →</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-01-main.svg" data-lightbox-title="TEN — Plataforma Web Principal">
+            <img src="assets/screens/ten-01-main.svg" alt="TEN Main Web" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn1_t">Plataforma SaaS Multitenant — Web Principal</strong>
+            <span data-i18n="tn1_d">Acceso centralizado para centros infantiles con resolución dinámica de tenant y panel operativo.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-02-registration.svg" data-lightbox-title="TEN — Formulario de Registro de Niños">
+            <img src="assets/screens/ten-02-registration.svg" alt="TEN Registration" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn2_t">Formulario de Matrícula y Registro</strong>
+            <span data-i18n="tn2_d">Captura de datos del menor, acudientes y asignación a grupos dentro del contexto aislado del centro.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-03-roster.svg" data-lightbox-title="TEN — Directorio de Centro">
+            <img src="assets/screens/ten-03-roster.svg" alt="TEN Roster" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn3_t">Directorio Operativo de Niños Registrados</strong>
+            <span data-i18n="tn3_d">Listado con búsqueda rápida, estados de asistencia y acceso a ficha clínica y documental.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-04-documents.svg" data-lightbox-title="TEN — Módulo de Documentos Dinámicos">
+            <img src="assets/screens/ten-04-documents.svg" alt="TEN Documents" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn4_t">Módulo de Documentos y Firmas Electrónicas</strong>
+            <span data-i18n="tn4_d">Formularios dinámicos configurables, flujos de aprobación, generación de PDF y firma electrónica (DocuSeal).</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-05-activity.svg" data-lightbox-title="TEN — Registro Diario de Actividades">
+            <img src="assets/screens/ten-05-activity.svg" alt="TEN Daily Activity" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn5_t">Registro Diario de Asistencia y Actividades</strong>
+            <span data-i18n="tn5_d">Control de check-in/out, alimentación, siestas y observaciones sincronizadas en tiempo real.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-06-portal.svg" data-lightbox-title="TEN — Portal de Padres">
+            <img src="assets/screens/ten-06-portal.svg" alt="TEN Parent Portal" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn6_t">Portal de Padres y Mensajería Staff-Padres</strong>
+            <span data-i18n="tn6_d">Autoservicio controlado para consultar asistencia, mensajería directa con staff, facturas y pagos.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="shot-thumb" data-lightbox-img="assets/screens/ten-07-summary.svg" data-lightbox-title="TEN — Resumen Mensual de Actividad">
+            <img src="assets/screens/ten-07-summary.svg" alt="TEN Monthly Summary" loading="lazy" />
+          </div>
+          <figcaption class="shot-caption">
+            <strong data-i18n="tn7_t">Resumen Mensual de Actividad y Facturación</strong>
+            <span data-i18n="tn7_d">Consolidado mensual para seguimiento administrativo, pagos y auditoría de centro.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="callout">
+      <strong data-i18n="conf_lbl">Aviso de confidencialidad:</strong>
+      <span data-i18n="conf_txt">Todas las capturas han sido anonimizadas para proteger datos de clientes, credenciales y endpoints privados en producción.</span>
+    </div>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="f_port">Portafolio</a>
+        <a href="cv.html">CV</a>
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "Capturas de Proyectos — Portafolio | Jaime Alvarez Vasquez",
+        nav_back: "← Portafolio",
+        back_home: "← Volver al Portafolio",
+        badge: "Galería Técnica · Pantallas Anonimizadas en Producción",
+        title: "Capturas de Proyectos",
+        subtitle: "Selección de interfaces, módulos operativos, flujos regulatorios y paneles administrativos anonimizados. Haz clic en cualquier captura para ampliarla.",
+        view_proj: "Ver arquitectura completa →",
+        conf_lbl: "Aviso de confidencialidad:",
+        conf_txt: "Todas las capturas han sido anonimizadas para proteger datos de clientes, credenciales y endpoints privados en producción.",
+        f_port: "Portafolio"
+      },
+      en: {
+        page_title: "Project Screenshots — Portfolio | Jaime Alvarez Vasquez",
+        nav_back: "← Portfolio",
+        back_home: "← Back to Portfolio",
+        badge: "Technical Gallery · Anonymized Production Screens",
+        title: "Project Screenshots",
+        subtitle: "Selected anonymized interfaces, operational modules, regulatory flows, and admin panels. Click any screenshot to zoom in.",
+        view_proj: "View full architecture →",
+        tz1_t: "Public Services Experience",
+        tz1_d: "Web service-request portal connected to the real-time dispatch engine and geocoding.",
+        tz2_t: "Passenger Mobility Landing Page",
+        tz2_d: "Public onboarding and multi-channel access page for passengers and partners.",
+        tz3_t: "WhatsApp-Assisted Service Request",
+        tz3_d: "Automated conversational flow (FastAPI + Gemini + RAG) with address validation and trip creation.",
+        tz4_t: "Geographic Zone Management (GeoJSON Polygons)",
+        tz4_d: "Queue-zone polygon definitions with Ray Casting detection and area calculation for FIFO dispatch.",
+        tz5_t: "Driver Administration & Compliance",
+        tz5_d: "Driver onboarding, document verification, wallet enforcement (d_wallet), and automated sanctions.",
+        tz6_t: "Service Operations & Lifecycle Supervision",
+        tz6_d: "Real-time monitoring of assignment states, timeouts, reassignments, and event audit logs.",
+        am1_t: "Operational Invoices List",
+        am1_d: "Initial review and classification of FX transactions eligible for AML compliance.",
+        am2_t: "Reportable Invoices (FINTRAC / FIUs)",
+        am2_d: "Legal threshold aggregation filters (EFTI, EFTO, LCTR, STR) and risk alert review.",
+        am3_t: "Regulatory Integration Configuration",
+        am3_d: "Operational settings, test/production modes, and secure connectivity with government authorities.",
+        am4_t: "Generated Regulatory Submission Payload",
+        am4_d: "Validated JSON/XML batch generated in ~2 s (down from 20–30 min manually) for REST API submission.",
+        pb1_t: "Estimate Creation — General Information",
+        pb1_d: "Customer specs, quantities, and print parameters persisted in MySQL.",
+        pb2_t: "Prepress & Production Operations",
+        pb2_d: "Material calculations, press timings, and job tickets synced via Node.js/Express API.",
+        pb3_t: "Employee Time-Card Registration",
+        pb3_d: "Machine and production-order time tracking for efficiency and job costing.",
+        pb4_t: "Estimate & Profitability Report",
+        pb4_d: "Consolidated operational reporting following migration from InterSystems Caché to MySQL.",
+        tn1_t: "Multi-Tenant SaaS — Main Web Page",
+        tn1_d: "Centralized center access with dynamic tenant resolution and operations dashboard.",
+        tn2_t: "Child Registration Form",
+        tn2_d: "Captures child and guardian details with group assignment inside the isolated tenant context.",
+        tn3_t: "Center Roster — Registered Children",
+        tn3_d: "Searchable directory with attendance status and access to child/document records.",
+        tn4_t: "Documents & Electronic Signatures Module",
+        tn4_d: "Configurable dynamic forms, approval workflows, PDF output, and DocuSeal e-signatures.",
+        tn5_t: "Daily Attendance & Activity Log",
+        tn5_d: "Check-in/out, meals, naps, and observations synchronized in real time.",
+        tn6_t: "Parent Portal & Staff-Parent Messaging",
+        tn6_d: "Controlled self-service portal for attendance, direct staff messaging, billing, and payments.",
+        tn7_t: "Monthly Activity & Billing Summary",
+        tn7_d: "Monthly consolidation for center administration, payments, and audit tracking.",
+        conf_lbl: "Confidentiality Notice:",
+        conf_txt: "All screenshots are anonymized to protect client data, credentials, and private production endpoints.",
+        f_port: "Portfolio"
+      },
+      pt: {
+        page_title: "Capturas de Projetos — Portefólio | Jaime Alvarez Vasquez",
+        nav_back: "← Portefólio",
+        back_home: "← Voltar ao Portefólio",
+        badge: "Galeria Técnica · Ecrãs Anonimizados em Produção",
+        title: "Capturas de Projetos",
+        subtitle: "Seleção de interfaces, módulos operacionais, fluxos regulatórios e painéis administrativos anonimizados. Clique em qualquer captura para ampliar.",
+        view_proj: "Ver arquitetura completa →",
+        tz1_t: "Experiência de Serviços Públicos",
+        tz1_d: "Portal web de pedidos ligado ao motor de despacho em tempo real e geocodificação.",
+        tz2_t: "Landing de Mobilidade para Passageiros",
+        tz2_d: "Página pública de captação e acesso multicanal para passageiros e parceiros.",
+        tz3_t: "Pedido Assistido por WhatsApp",
+        tz3_d: "Fluxo conversacional automatizado (FastAPI + Gemini + RAG) com validação de morada e criação de viagem.",
+        tz4_t: "Gestão de Zonas Geográficas (Polígonos GeoJSON)",
+        tz4_d: "Definição de polígonos com deteção Ray Casting e cálculo de área para filas FIFO.",
+        tz5_t: "Administração e Conformidade de Motoristas",
+        tz5_d: "Verificação documental, controlo de saldo (d_wallet) e sanções automáticas.",
+        tz6_t: "Supervisão Operacional de Serviços",
+        tz6_d: "Monitorização em tempo real de estados de atribuição, timeouts, reatribuições e auditoria.",
+        am1_t: "Lista de Faturas Operacionais",
+        am1_d: "Revisão e classificação inicial de transações de câmbio elegíveis para conformidade AML.",
+        am2_t: "Faturas Reportáveis (FINTRAC / FIUs)",
+        am2_d: "Filtros de agregação por limiares legais (EFTI, EFTO, LCTR, STR) e alertas de risco.",
+        am3_t: "Configuração da Integração Regulatória",
+        am3_d: "Parâmetros operacionais, modos de teste/produção e ligação segura com autoridades.",
+        am4_t: "Carga de Envio Regulatório Gerada",
+        am4_d: "Lote JSON/XML validado gerado em ~2 s (antes 20–30 min manuais) para envio via API REST.",
+        pb1_t: "Criação de Orçamentos — Informação Geral",
+        pb1_d: "Especificações de cliente, quantidades e parâmetros de impressão em MySQL.",
+        pb2_t: "Operações de Pré-impressão e Produção",
+        pb2_d: "Cálculo de materiais, tempos de prensa e ordens de trabalho sincronizadas via API Node.js/Express.",
+        pb3_t: "Registo de Tempos de Colaboradores",
+        pb3_d: "Controlo de horas por máquina e ordem de produção para cálculo de eficiência e custos.",
+        pb4_t: "Relatório de Orçamento e Rentabilidade",
+        pb4_d: "Relatórios operacionais consolidados após a migração de InterSystems Caché para MySQL.",
+        tn1_t: "SaaS Multitenant — Página Web Principal",
+        tn1_d: "Acesso centralizado para creches com resolução dinâmica de tenant e painel operacional.",
+        tn2_t: "Formulário de Matrícula e Registo",
+        tn2_d: "Registo de dados da criança, encarregados de educação e grupos no contexto isolado do centro.",
+        tn3_t: "Diretório Operacional de Crianças",
+        tn3_d: "Lista pesquisável com estado de assiduidade e acesso a documentos.",
+        tn4_t: "Módulo de Documentos e Assinaturas Eletrónicas",
+        tn4_d: "Formulários dinâmicos, fluxos de aprovação, geração de PDF e assinatura eletrónica (DocuSeal).",
+        tn5_t: "Registo Diário de Assiduidade e Atividades",
+        tn5_d: "Controlo de check-in/out, refeições, sestas e observações sincronizadas em tempo real.",
+        tn6_t: "Portal de Pais e Mensagens Equipa-Pais",
+        tn6_d: "Autosserviço controlado para assiduidade, mensagens diretas com a equipa, faturação e pagamentos.",
+        tn7_t: "Resumo Mensal de Atividade e Faturação",
+        tn7_d: "Consolidação mensal para gestão administrativa, pagamentos e auditoria.",
+        conf_lbl: "Aviso de confidencialidade:",
+        conf_txt: "Todas as capturas foram anonimizadas para proteger dados de clientes, credenciais e endpoints privados em produção.",
+        f_port: "Portefólio"
+      }
+    };
+  </script>
+  <script src="i18n.js?v=2"></script>
+</body>
+</html>
