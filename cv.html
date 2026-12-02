@@ -116,21 +116,89 @@
     }
 
     @media print {
+      @page {
+        size: A4 portrait;
+        margin: 8.5mm 11mm;
+      }
+      html, body {
+        width: 210mm;
+        background: #ffffff !important;
+        color: #111827 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
       .cv-toolbar {
         display: none !important;
       }
       .cv-sheet {
-        border: 0;
-        padding: 0;
-        margin: 0;
-        box-shadow: none;
+        border: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        min-height: 278mm !important;
+        max-height: 279mm !important;
+        overflow: hidden !important;
+        zoom: var(--print-zoom, 1);
+      }
+      .cv-header {
+        padding-bottom: 8px !important;
+        margin-bottom: 6px !important;
+      }
+      .cv-header h1 {
+        font-size: 17pt !important;
+        margin-bottom: 2px !important;
+      }
+      .cv-headline {
+        font-size: 9.5pt !important;
+        margin-bottom: 3px !important;
+      }
+      .cv-contact {
+        font-size: 8.2pt !important;
       }
       .cv-section {
-        margin-top: 10px;
+        margin-top: var(--print-sec-gap, 7px) !important;
+        break-inside: avoid;
+      }
+      .cv-section h2 {
+        font-size: 9.2pt !important;
+        margin-bottom: 4px !important;
+        padding-bottom: 2px !important;
+      }
+      .cv-role {
+        margin-bottom: 3px !important;
+      }
+      .cv-role strong {
+        font-size: 9.2pt !important;
+      }
+      .cv-role span {
+        font-size: 8pt !important;
+      }
+      .cv-sub {
+        margin: 5px 0 3px !important;
+        font-size: 8.8pt !important;
       }
       .cv-section p, .cv-section ul {
-        font-size: 9pt;
-        line-height: 1.35;
+        font-size: var(--print-font, 8.6pt) !important;
+        line-height: var(--print-leading, 1.32) !important;
+        margin-bottom: 3px !important;
+      }
+      .cv-section li + li {
+        margin-top: var(--print-li-gap, 2.5px) !important;
+      }
+      a {
+        color: #1d4ed8 !important;
+        text-decoration: none !important;
       }
     }
   </style>
@@ -399,5 +467,49 @@
     };
   </script>
   <script src="i18n.js?v=3"></script>
+  <script>
+    (function () {
+      const sheet = document.querySelector(".cv-sheet");
+      if (!sheet) return;
+
+      function fitA4ForPrint() {
+        // Printable A4 height at 96dpi (~280mm with 8.5mm top/bottom margins)
+        const targetPx = (280 / 25.4) * 96;
+        const root = document.documentElement;
+
+        // Temporarily measure with compact print-like width (188mm)
+        const prevWidth = sheet.style.width;
+        const prevPad = sheet.style.padding;
+        sheet.style.width = "188mm";
+        sheet.style.padding = "0";
+        root.style.setProperty("--print-zoom", "1");
+        root.style.setProperty("--print-font", "8.6pt");
+        root.style.setProperty("--print-leading", "1.32");
+        root.style.setProperty("--print-sec-gap", "7px");
+        root.style.setProperty("--print-li-gap", "2.5px");
+
+        const h = sheet.scrollHeight;
+        if (h > targetPx) {
+          const ratio = Math.max(0.82, Math.min(1, (targetPx - 4) / h));
+          root.style.setProperty("--print-zoom", ratio.toFixed(3));
+        }
+
+        sheet.style.width = prevWidth;
+        sheet.style.padding = prevPad;
+      }
+
+      function resetPrintVars() {
+        const root = document.documentElement;
+        root.style.removeProperty("--print-zoom");
+        root.style.removeProperty("--print-font");
+        root.style.removeProperty("--print-leading");
+        root.style.removeProperty("--print-sec-gap");
+        root.style.removeProperty("--print-li-gap");
+      }
+
+      window.addEventListener("beforeprint", fitA4ForPrint);
+      window.addEventListener("afterprint", resetPrintVars);
+    })();
+  </script>
 </body>
 </html>
