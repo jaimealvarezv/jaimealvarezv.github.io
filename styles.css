@@ -595,19 +595,27 @@ footer {
 }
 
 /* Print */
+@page {
+  margin: 12mm;
+}
+
 @media print {
-  .topbar, .hero-actions, .icon-btn, .case-nav {
+  .topbar, .hero-actions, .icon-btn, .case-nav, .controls, footer {
     display: none !important;
   }
   body {
     background: #ffffff;
     color: #111827;
   }
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
   .card, .card-static, .expertise-card, .profile-item {
     box-shadow: none;
     break-inside: avoid;
   }
   .hero {
-    padding-top: 12px;
+    padding-top: 8px;
   }
 }
