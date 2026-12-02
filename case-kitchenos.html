@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KitchenOS — FoodTech &amp; Bot WhatsApp | Jaime Alvarez Vasquez</title>
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html#projects" data-i18n="nav_back">← Portafolio</a>
+        <a href="#overview" data-i18n="nav_overview">Resumen</a>
+        <a href="#whatsapp" data-i18n="nav_bot">Bot WhatsApp</a>
+        <a href="#architecture" data-i18n="nav_arch">Arquitectura</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" id="btn-pt" aria-pressed="false">PT</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <a href="index.html" class="breadcrumb" data-i18n="back_home">← Volver al Portafolio</a>
+      <div class="badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span data-i18n="badge">Proyecto en Producción · FoodTech, Multi-Tenant &amp; Automatización WhatsApp</span>
+      </div>
+      <h1 data-i18n="title">KitchenOS — Plataforma FoodTech &amp; Bot de WhatsApp</h1>
+      <p class="hero-desc" data-i18n="subtitle">
+        Plataforma FoodTech multitenant (Kitchen-as-a-Service) diseñada para coordinar demanda, producción en cocina, pagos, logística de domicilios y automatización conversacional de pedidos de extremo a extremo a través de WhatsApp.
+      </p>
+      <div class="tags">
+        <span class="tag">WhatsApp Cloud API</span>
+        <span class="tag">n8n / Automatización</span>
+        <span class="tag">Node.js / TypeScript</span>
+        <span class="tag">Multi-Tenancy</span>
+        <span class="tag">Fleetbase / Logística</span>
+        <span class="tag">PostgreSQL / REST APIs</span>
+      </div>
+    </section>
+
+    <section id="overview">
+      <div class="section-header">
+        <h2 data-i18n="ov_title">Qué hace KitchenOS</h2>
+        <span class="section-subtitle" data-i18n="ov_sub">Coordinación de demanda, cocina, pagos y entrega</span>
+      </div>
+
+      <div class="callout" style="margin-bottom: 18px;">
+        <strong data-i18n="impact_lbl">Enfoque del Proyecto:</strong>
+        <span data-i18n="impact_txt">Orquestación completa del ciclo de pedidos por WhatsApp —desde la captación y validación de cobertura geográfica hasta el pago, preparación en cocina, despacho de mensajero y conciliación posventa— sobre un núcleo multiempresa desacoplado.</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="ov_c1_t">Motor Operativo Multiempresa</h3>
+          <p data-i18n="ov_c1_p">
+            Separa explícitamente Organización, Marca, Proveedor y Cocina/Sede (tenant_id) en API y base de datos, permitiendo operar múltiples marcas o cocinas sin acoplamientos rígidos y con trazabilidad por ID único de pedido.
+          </p>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="ov_c2_t">Logística, Pagos y Conciliación</h3>
+          <p data-i18n="ov_c2_p">
+            Conecta verificación de pagos, envío automático a cocina para aceptación/preparación, asignación de repartidores (integración con Fleetbase y rutas) y cierre con evidencia de entrega, costos y reportes.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="whatsapp">
+      <div class="section-header">
+        <h2 data-i18n="bot_title">Automatizaciones del Bot de WhatsApp</h2>
+        <span class="section-subtitle" data-i18n="bot_sub">Flujo conversacional automatizado de extremo a extremo</span>
+      </div>
+      <div class="grid-3">
+        <div class="card-static">
+          <h3 data-i18n="b1_t">1. Captación y Validación Geográfica</h3>
+          <ul>
+            <li data-i18n="b1_1">Identificación del origen del contacto (Instagram, anuncios, QR o referido) y recuperación de perfil.</li>
+            <li data-i18n="b1_2">Validación de barrio, zona y cobertura horaria antes de mostrar el catálogo, evitando pedidos fuera de rango.</li>
+            <li data-i18n="b1_3">Cálculo automático de condiciones y tarifa de domicilio según la zona confirmada.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="b2_t">2. Catálogo, Carrito y Pago</h3>
+          <ul>
+            <li data-i18n="b2_1">Catálogo dinámico filtrado por zona y disponibilidad real (proteínas, acompañamientos, cupones y horarios límite).</li>
+            <li data-i18n="b2_2">Construcción interactiva de carrito con personalizaciones, múltiples ítems y revalidación de dirección.</li>
+            <li data-i18n="b2_3">Confirmación de pedido, verificación de pago, generación de ID único y registro de transacción.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="b3_t">3. Cocina, Despacho y Posventa</h3>
+          <ul>
+            <li data-i18n="b3_1">Notificación automática a cocina para aceptación, preparación, empaque y cambio de estado.</li>
+            <li data-i18n="b3_2">Asignación de mensajero, seguimiento de entrega y captura de evidencia logística.</li>
+            <li data-i18n="b3_3">Manejo automatizado de excepciones (falta de stock, reprogramación, reembolsos), PQR y conciliación.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="section-header">
+        <h2 data-i18n="arch_title">Arquitectura y Capacidades Técnicas</h2>
+        <span class="section-subtitle" data-i18n="arch_sub">Contratos por dominio y automatización</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-static">
+          <h3 data-i18n="a1_t">Aislamiento y Contratos</h3>
+          <ul>
+            <li data-i18n="a1_1">Separación modular de dominios: demanda, producción, pagos, logística y marca.</li>
+            <li data-i18n="a1_2">Trazabilidad completa pedido → origen → costo → entrega → recompra mediante eventos correlacionados.</li>
+          </ul>
+        </div>
+        <div class="card-static">
+          <h3 data-i18n="a2_t">Automatización y Resiliencia</h3>
+          <ul>
+            <li data-i18n="a2_1">Flujos orquestados con webhooks, máquinas de estados de pedido y rutas de recuperación ante fallos.</li>
+            <li data-i18n="a2_2">Feature flags para validar módulos comerciales (cupones, escalera de domicilios) de forma controlada.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong data-i18n="conf_lbl">Aviso de confidencialidad:</strong>
+        <span data-i18n="conf_txt">Se describe la arquitectura funcional y técnica del ecosistema omitiendo credenciales, webhooks privados y datos comerciales de clientes.</span>
+      </div>
+
+      <div class="case-nav">
+        <a class="btn" href="case-ten.html" data-i18n="nav_prev">← Anterior: A&amp;A Global / TEN</a>
+        <a class="btn btn-primary" href="index.html" data-i18n="nav_home">Volver al Portafolio →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "KitchenOS — FoodTech & Bot WhatsApp | Jaime Alvarez Vasquez",
+        nav_back: "← Portafolio",
+        nav_overview: "Resumen",
+        nav_bot: "Bot WhatsApp",
+        nav_arch: "Arquitectura",
+        back_home: "← Volver al Portafolio",
+        badge: "Proyecto en Producción · FoodTech, Multi-Tenant & Automatización WhatsApp",
+        title: "KitchenOS — Plataforma FoodTech & Bot de WhatsApp",
+        subtitle: "Plataforma FoodTech multitenant (Kitchen-as-a-Service) diseñada para coordinar demanda, producción en cocina, pagos, logística de domicilios y automatización conversacional de pedidos de extremo a extremo a través de WhatsApp.",
+        ov_title: "Qué hace KitchenOS",
+        ov_sub: "Coordinación de demanda, cocina, pagos y entrega",
+        impact_lbl: "Enfoque del Proyecto:",
+        impact_txt: "Orquestación completa del ciclo de pedidos por WhatsApp —desde la captación y validación de cobertura geográfica hasta el pago, preparación en cocina, despacho de mensajero y conciliación posventa— sobre un núcleo multiempresa desacoplado.",
+        ov_c1_t: "Motor Operativo Multiempresa",
+        ov_c1_p: "Separa explícitamente Organización, Marca, Proveedor y Cocina/Sede (tenant_id) en API y base de datos, permitiendo operar múltiples marcas o cocinas sin acoplamientos rígidos y con trazabilidad por ID único de pedido.",
+        ov_c2_t: "Logística, Pagos y Conciliación",
+        ov_c2_p: "Conecta verificación de pagos, envío automático a cocina para aceptación/preparación, asignación de repartidores (integración con Fleetbase y rutas) y cierre con evidencia de entrega, costos y reportes.",
+        bot_title: "Automatizaciones del Bot de WhatsApp",
+        bot_sub: "Flujo conversacional automatizado de extremo a extremo",
+        b1_t: "1. Captación y Validación Geográfica",
+        b1_1: "Identificación del origen del contacto (Instagram, anuncios, QR o referido) y recuperación de perfil.",
+        b1_2: "Validación de barrio, zona y cobertura horaria antes de mostrar el catálogo, evitando pedidos fuera de rango.",
+        b1_3: "Cálculo automático de condiciones y tarifa de domicilio según la zona confirmada.",
+        b2_t: "2. Catálogo, Carrito y Pago",
+        b2_1: "Catálogo dinámico filtrado por zona y disponibilidad real (proteínas, acompañamientos, cupones y horarios límite).",
+        b2_2: "Construcción interactiva de carrito con personalizaciones, múltiples ítems y revalidación de dirección.",
+        b2_3: "Confirmación de pedido, verificación de pago, generación de ID único y registro de transacción.",
+        b3_t: "3. Cocina, Despacho y Posventa",
+        b3_1: "Notificación automática a cocina para aceptación, preparación, empaque y cambio de estado.",
+        b3_2: "Asignación de mensajero, seguimiento de entrega y captura de evidencia logística.",
+        b3_3: "Manejo automatizado de excepciones (falta de stock, reprogramación, reembolsos), PQR y conciliación.",
+        arch_title: "Arquitectura y Capacidades Técnicas",
+        arch_sub: "Contratos por dominio y automatización",
+        a1_t: "Aislamiento y Contratos",
+        a1_1: "Separación modular de dominios: demanda, producción, pagos, logística y marca.",
+        a1_2: "Trazabilidad completa pedido → origen → costo → entrega → recompra mediante eventos correlacionados.",
+        a2_t: "Automatización y Resiliencia",
+        a2_1: "Flujos orquestados con webhooks, máquinas de estados de pedido y rutas de recuperación ante fallos.",
+        a2_2: "Feature flags para validar módulos comerciales (cupones, escalera de domicilios) de forma controlada.",
+        conf_lbl: "Aviso de confidencialidad:",
+        conf_txt: "Se describe la arquitectura funcional y técnica del ecosistema omitiendo credenciales, webhooks privados y datos comerciales de clientes.",
+        nav_prev: "← Anterior: A&A Global / TEN",
+        nav_home: "Volver al Portafolio →"
+      },
+      en: {
+        page_title: "KitchenOS — FoodTech & WhatsApp Bot | Jaime Alvarez Vasquez",
+        nav_back: "← Portfolio",
+        nav_overview: "Overview",
+        nav_bot: "WhatsApp Bot",
+        nav_arch: "Architecture",
+        back_home: "← Back to Portfolio",
+        badge: "Production Project · FoodTech, Multi-Tenant & WhatsApp Automation",
+        title: "KitchenOS — FoodTech Platform & WhatsApp Bot",
+        subtitle: "Multi-tenant FoodTech platform (Kitchen-as-a-Service) engineered to coordinate demand, kitchen production, payments, delivery logistics, and end-to-end conversational order automation over WhatsApp.",
+        ov_title: "What KitchenOS Does",
+        ov_sub: "Coordinating demand, kitchen, payments, and delivery",
+        impact_lbl: "Project Focus:",
+        impact_txt: "Full WhatsApp order-lifecycle orchestration—from lead capture and geographic coverage validation to payment verification, kitchen preparation, courier dispatch, and post-sale reconciliation—on a decoupled multi-tenant core.",
+        ov_c1_t: "Multi-Company Operational Core",
+        ov_c1_p: "Explicitly separates Organization, Brand, Provider, and Facility (tenant_id) across APIs and database, enabling multiple brands and kitchens without tight coupling and with unique order ID traceability.",
+        ov_c2_t: "Logistics, Payments & Reconciliation",
+        ov_c2_p: "Connects payment verification, automated kitchen acceptance/preparation dispatch, courier assignment (Fleetbase integration and routing), and delivery proof, cost tracking, and reporting.",
+        bot_title: "WhatsApp Bot Automations",
+        bot_sub: "End-to-end automated conversational order flow",
+        b1_t: "1. Lead Capture & Zone Validation",
+        b1_1: "Tracks contact source (Instagram, ads, QR, referrals) and retrieves permitted customer profiles.",
+        b1_2: "Validates neighborhood, delivery zone, and operating hours before displaying the menu.",
+        b1_3: "Automatically computes delivery fee and conditions based on the confirmed zone.",
+        b2_t: "2. Catalog, Cart & Payment",
+        b2_1: "Dynamic menu filtered by zone and real-time availability (proteins, sides, coupons, cutoff times).",
+        b2_2: "Interactive cart builder with customizations, multi-item orders, and address re-validation.",
+        b2_3: "Order confirmation, payment verification, unique order ID generation, and transaction logging.",
+        b3_t: "3. Kitchen, Dispatch & Post-Sale",
+        b3_1: "Automated kitchen notification for acceptance, prep, packaging, and state transitions.",
+        b3_2: "Courier assignment, delivery tracking, and proof-of-delivery capture.",
+        b3_3: "Automated exception handling (out-of-stock, rescheduling, refunds), support tickets, and reconciliation.",
+        arch_title: "Architecture & Technical Capabilities",
+        arch_sub: "Domain contracts and workflow automation",
+        a1_t: "Isolation & Domain Contracts",
+        a1_1: "Modular separation of demand, production, payments, logistics, and brand domains.",
+        a1_2: "Full order → source → cost → delivery → repeat-purchase traceability via correlated events.",
+        a2_t: "Automation & Resilience",
+        a2_1: "Webhook-orchestrated workflows, order state machines, and recovery paths for edge cases.",
+        a2_2: "Feature flags to roll out commercial modules (coupons, tiered delivery fees) safely.",
+        conf_lbl: "Confidentiality Notice:",
+        conf_txt: "This page outlines the functional and technical architecture while omitting credentials, private webhooks, and client commercial data.",
+        nav_prev: "← Previous: A&A Global / TEN",
+        nav_home: "Back to Portfolio →"
+      },
+      pt: {
+        page_title: "KitchenOS — FoodTech & Bot WhatsApp | Jaime Alvarez Vasquez",
+        nav_back: "← Portefólio",
+        nav_overview: "Resumo",
+        nav_bot: "Bot WhatsApp",
+        nav_arch: "Arquitetura",
+        back_home: "← Voltar ao Portefólio",
+        badge: "Projeto em Produção · FoodTech, Multi-Tenant & Automatização WhatsApp",
+        title: "KitchenOS — Plataforma FoodTech & Bot de WhatsApp",
+        subtitle: "Plataforma FoodTech multitenant (Kitchen-as-a-Service) concebida para coordenar procura, produção em cozinha, pagamentos, logística de entregas e automatização conversacional de pedidos ponta a ponta via WhatsApp.",
+        ov_title: "O que faz o KitchenOS",
+        ov_sub: "Coordenação de procura, cozinha, pagamentos e entrega",
+        impact_lbl: "Foco do Projeto:",
+        impact_txt: "Orquestração completa do ciclo de pedidos por WhatsApp — desde a captação e validação de cobertura geográfica até ao pagamento, preparação em cozinha, despacho de estafeta e reconciliação pós-venda — num núcleo multiempresa desacoplado.",
+        ov_c1_t: "Núcleo Operacional Multiempresa",
+        ov_c1_p: "Separa explicitamente Organização, Marca, Fornecedor e Cozinha/Unidade (tenant_id) na API e base de dados, permitindo operar múltiplas marcas sem acoplamentos rígidos e com rastreabilidade por ID único.",
+        ov_c2_t: "Logística, Pagamentos e Reconciliação",
+        ov_c2_p: "Liga verificação de pagamentos, envio automático para cozinha para aceitação/preparação, atribuição de estafetas (integração Fleetbase e rotas) e fecho com evidência de entrega, custos e relatórios.",
+        bot_title: "Automatizações do Bot de WhatsApp",
+        bot_sub: "Fluxo conversacional automatizado ponta a ponta",
+        b1_t: "1. Captação e Validação Geográfica",
+        b1_1: "Identificação da origem do contacto (Instagram, anúncios, QR ou referência) e recuperação de perfil.",
+        b1_2: "Validação de zona, morada e horário antes de apresentar o menu, evitando pedidos fora de cobertura.",
+        b1_3: "Cálculo automático de condições e taxa de entrega conforme a zona confirmada.",
+        b2_t: "2. Catálogo, Carrinho e Pagamento",
+        b2_1: "Menu dinâmico filtrado por zona e disponibilidade real (proteínas, acompanhamentos, cupões e horários limite).",
+        b2_2: "Construção interativa de carrinho com personalizações, múltiplos itens e revalidação de morada.",
+        b2_3: "Confirmação de pedido, verificação de pagamento, geração de ID único e registo de transação.",
+        b3_t: "3. Cozinha, Despacho e Pós-Venda",
+        b3_1: "Notificação automática à cozinha para aceitação, preparação, embalamento e transição de estado.",
+        b3_2: "Atribuição de estafeta, seguimento de entrega e registo de evidência logística.",
+        b3_3: "Gestão automatizada de exceções (ruturas de stock, reagendamento, reembolsos), suporte e reconciliação.",
+        arch_title: "Arquitetura e Capacidades Técnicas",
+        arch_sub: "Contratos por domínio e automatização",
+        a1_t: "Isolamento e Contratos",
+        a1_1: "Separação modular de domínios: procura, produção, pagamentos, logística e marca.",
+        a1_2: "Rastreabilidade completa pedido → origem → custo → entrega → recompra através de eventos correlacionados.",
+        a2_t: "Automatização e Resiliência",
+        a2_1: "Fluxos orquestrados com webhooks, máquinas de estados de pedido e rotas de recuperação.",
+        a2_2: "Feature flags para validar módulos comerciais (cupões, taxas escalonadas) de forma controlada.",
+        conf_lbl: "Aviso de confidencialidade:",
+        conf_txt: "Descreve-se a arquitetura funcional e técnica omitindo credenciais, webhooks privados e dados comerciais de clientes.",
+        nav_prev: "← Anterior: A&A Global / TEN",
+        nav_home: "Voltar ao Portefólio →"
+      }
+    };
+  </script>
+  <script src="i18n.js?v=2"></script>
+</body>
+</html>
