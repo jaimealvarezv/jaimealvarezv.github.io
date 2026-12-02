@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CV — Jaime Alvarez Vasquez | Full Stack Senior &amp; Seguridad Informática</title>
   <meta name="description" content="Curriculum Vitae de Jaime Alvarez Vasquez — Ingeniero Informático (Sistemas), Desarrollador Full Stack Senior, 4D y Seguridad Informática." />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <style>
     .cv-sheet {
       background: var(--surface);
@@ -118,12 +121,13 @@
     @media print {
       @page {
         size: A4 portrait;
-        margin: 8.5mm 11mm;
+        margin: 10mm 12mm;
       }
       html, body {
         width: 210mm;
         background: #ffffff !important;
-        color: #111827 !important;
+        color: #1e293b !important;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
         margin: 0 !important;
         padding: 0 !important;
         -webkit-print-color-adjust: exact;
@@ -135,7 +139,7 @@
         padding: 0 !important;
         margin: 0 !important;
       }
-      .cv-toolbar {
+      .cv-toolbar, .topbar, footer {
         display: none !important;
       }
       .cv-sheet {
@@ -143,61 +147,160 @@
         padding: 0 !important;
         margin: 0 !important;
         box-shadow: none !important;
+        background: #ffffff !important;
         display: flex !important;
         flex-direction: column !important;
         justify-content: space-between !important;
-        min-height: 278mm !important;
-        max-height: 279mm !important;
-        overflow: hidden !important;
+        min-height: 276mm !important;
         zoom: var(--print-zoom, 1);
       }
+
+      /* Cabecera ejecutiva asimétrica exclusiva para PDF/Impresión */
       .cv-header {
-        padding-bottom: 8px !important;
-        margin-bottom: 6px !important;
+        display: grid !important;
+        grid-template-columns: 1.35fr 1fr;
+        align-items: center;
+        gap: 12px;
+        text-align: left !important;
+        padding-bottom: 10px !important;
+        margin-bottom: 10px !important;
+        border-bottom: 2px solid #1b365d !important;
       }
       .cv-header h1 {
-        font-size: 17pt !important;
-        margin-bottom: 2px !important;
+        font-family: "Plus Jakarta Sans", -apple-system, sans-serif !important;
+        font-size: 20pt !important;
+        font-weight: 800 !important;
+        color: #0f172a !important;
+        letter-spacing: -0.025em !important;
+        margin: 0 0 2px !important;
+        line-height: 1.1 !important;
       }
       .cv-headline {
-        font-size: 9.5pt !important;
-        margin-bottom: 3px !important;
+        font-family: "Plus Jakarta Sans", -apple-system, sans-serif !important;
+        font-size: 9.8pt !important;
+        font-weight: 600 !important;
+        color: #1d4ed8 !important;
+        margin: 0 !important;
+        line-height: 1.3 !important;
       }
       .cv-contact {
-        font-size: 8.2pt !important;
+        text-align: right !important;
+        font-size: 8.6pt !important;
+        line-height: 1.45 !important;
+        color: #475569 !important;
       }
+      .cv-contact a {
+        color: #1b365d !important;
+        font-weight: 500;
+      }
+
+      /* Secciones con tipografía amplia y legible */
       .cv-section {
-        margin-top: var(--print-sec-gap, 7px) !important;
+        margin-top: var(--print-sec-gap, 10px) !important;
         break-inside: avoid;
       }
       .cv-section h2 {
-        font-size: 9.2pt !important;
-        margin-bottom: 4px !important;
-        padding-bottom: 2px !important;
+        font-family: "Plus Jakarta Sans", -apple-system, sans-serif !important;
+        font-size: 9.6pt !important;
+        font-weight: 700 !important;
+        color: #1b365d !important;
+        letter-spacing: 0.06em !important;
+        border-bottom: 1px solid #cbd5e1 !important;
+        padding-bottom: 3px !important;
+        margin-bottom: 6px !important;
       }
+      .cv-section p {
+        font-size: 9.4pt !important;
+        line-height: 1.42 !important;
+        color: #334155 !important;
+        margin: 0 !important;
+      }
+
+      /* Habilidades en 2 columnas limpias para aprovechar el ancho A4 y ampliar letra */
+      .cv-skills-list {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px 16px;
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .cv-skills-list li {
+        margin: 0 !important;
+        padding: 5px 8px !important;
+        background: #f8fafc !important;
+        border-left: 2.5px solid #2563eb !important;
+        border-radius: 4px;
+        font-size: 8.7pt !important;
+        line-height: 1.35 !important;
+        color: #334155 !important;
+      }
+      .cv-skills-list li:last-child {
+        grid-column: 1 / -1;
+      }
+      .cv-skills-list li strong {
+        color: #0f172a !important;
+      }
+
+      /* Experiencia y Proyectos */
       .cv-role {
-        margin-bottom: 3px !important;
+        margin-bottom: 4px !important;
       }
       .cv-role strong {
-        font-size: 9.2pt !important;
+        font-family: "Plus Jakarta Sans", -apple-system, sans-serif !important;
+        font-size: 9.8pt !important;
+        color: #0f172a !important;
       }
       .cv-role span {
-        font-size: 8pt !important;
+        font-size: 8.6pt !important;
+        color: #64748b !important;
+      }
+      .cv-section ul:not(.cv-skills-list):not(.cv-edu-list) {
+        font-size: 9.1pt !important;
+        line-height: 1.38 !important;
+        color: #334155 !important;
+        padding-left: 15px !important;
+      }
+      .cv-section ul:not(.cv-skills-list):not(.cv-edu-list) li + li {
+        margin-top: var(--print-li-gap, 3.5px) !important;
+      }
+      .cv-section ul strong,
+      .cv-section ul a {
+        color: #0f172a !important;
       }
       .cv-sub {
-        margin: 5px 0 3px !important;
-        font-size: 8.8pt !important;
-      }
-      .cv-section p, .cv-section ul {
-        font-size: var(--print-font, 8.6pt) !important;
-        line-height: var(--print-leading, 1.32) !important;
-        margin-bottom: 3px !important;
-      }
-      .cv-section li + li {
-        margin-top: var(--print-li-gap, 2.5px) !important;
-      }
-      a {
+        font-family: "Plus Jakarta Sans", -apple-system, sans-serif !important;
+        margin: 8px 0 4px !important;
+        font-size: 9.2pt !important;
         color: #1d4ed8 !important;
+      }
+
+      /* Educación, Certificaciones e Idiomas en 3 columnas al pie */
+      .cv-edu-list {
+        display: grid !important;
+        grid-template-columns: 1.05fr 0.95fr 1.25fr;
+        gap: 10px;
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .cv-edu-list li {
+        margin: 0 !important;
+        padding: 6px 9px !important;
+        background: #f8fafc !important;
+        border: 1px solid #e2e8f0 !important;
+        border-radius: 5px;
+        font-size: 8.6pt !important;
+        line-height: 1.35 !important;
+        color: #334155 !important;
+      }
+      .cv-edu-list li strong {
+        display: block;
+        color: #1b365d !important;
+        margin-bottom: 1px;
+      }
+
+      a {
         text-decoration: none !important;
       }
     }
@@ -236,14 +339,16 @@
 
     <article class="cv-sheet">
       <header class="cv-header">
-        <h1>Jaime Alvarez Vasquez</h1>
-        <p class="cv-headline" data-i18n="headline">
-          Desarrollador Full Stack Senior | Node.js, TypeScript, React, Next.js, APIs REST, Docker y Seguridad Informática
-        </p>
+        <div>
+          <h1>Jaime Alvarez Vasquez</h1>
+          <p class="cv-headline" data-i18n="headline">
+            Desarrollador Full Stack Senior | Node.js, TypeScript, React, Next.js, APIs REST, Docker y Seguridad Informática
+          </p>
+        </div>
         <div class="cv-contact">
-          <span data-i18n="location">Portimão, Faro, Portugal (Remoto)</span> ·
+          <span data-i18n="location">Portimão, Faro, Portugal (Remoto)</span><br />
           <a href="tel:+351933950220">+351 933 950 220</a> ·
-          <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a> ·
+          <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a><br />
           <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
           <a href="https://jaimealvarezv.github.io" target="_blank" rel="noopener noreferrer" data-i18n="link_portfolio">Portafolio</a>
         </div>
@@ -258,7 +363,7 @@
 
       <section class="cv-section">
         <h2 data-i18n="s_skills">Habilidades Técnicas Principales</h2>
-        <ul>
+        <ul class="cv-skills-list">
           <li><strong data-i18n="sk1_l">Backend y APIs:</strong> <span data-i18n="sk1_v">Node.js, TypeScript, JavaScript, APIs REST, Web Services, Laravel, PHP, arquitectura e integración entre componentes.</span></li>
           <li><strong data-i18n="sk2_l">Frontend:</strong> <span data-i18n="sk2_v">React, Next.js, TypeScript, JavaScript, Vue.js, HTML5/CSS3, Blade, aplicaciones web responsivas.</span></li>
           <li><strong data-i18n="sk3_l">Bases de Datos:</strong> <span data-i18n="sk3_v">MySQL, MariaDB, MongoDB, SQL, DB2, modelado de datos, migración operativa e integraciones.</span></li>
@@ -292,7 +397,7 @@
 
       <section class="cv-section">
         <h2 data-i18n="s_edu">Educación, Certificaciones e Idiomas</h2>
-        <ul>
+        <ul class="cv-edu-list">
           <li><strong data-i18n="ed1_l">Educación:</strong> <span data-i18n="ed1_v">Ingeniería Informática (Sistemas) — Universidad EAFIT (Colombia).</span></li>
           <li><strong data-i18n="ed2_l">Certificaciones:</strong> <span data-i18n="ed2_v">Node.js, React JS, Docker, PHP — Verificadas por Talently.</span></li>
           <li><strong data-i18n="ed3_l">Idiomas (MCER):</strong> <span data-i18n="ed3_v">Español: Nativo (C2)  |  Inglés: Competencia profesional (C1)  |  Portugués (Portugal): Intermedio (B1/B2).</span></li>
@@ -473,38 +578,27 @@
       if (!sheet) return;
 
       function fitA4ForPrint() {
-        // Printable A4 height at 96dpi (~280mm with 8.5mm top/bottom margins)
-        const targetPx = (280 / 25.4) * 96;
+        // Only apply a gentle zoom if content exceeds 1 A4 printable height (276mm)
+        const targetPx = (276 / 25.4) * 96;
         const root = document.documentElement;
+        root.style.setProperty("--print-zoom", "1");
 
-        // Temporarily measure with compact print-like width (188mm)
+        // Estimate using print width (186mm); account for 2-col skills & 3-col footer savings (~110px)
         const prevWidth = sheet.style.width;
         const prevPad = sheet.style.padding;
-        sheet.style.width = "188mm";
+        sheet.style.width = "186mm";
         sheet.style.padding = "0";
-        root.style.setProperty("--print-zoom", "1");
-        root.style.setProperty("--print-font", "8.6pt");
-        root.style.setProperty("--print-leading", "1.32");
-        root.style.setProperty("--print-sec-gap", "7px");
-        root.style.setProperty("--print-li-gap", "2.5px");
-
-        const h = sheet.scrollHeight;
-        if (h > targetPx) {
-          const ratio = Math.max(0.82, Math.min(1, (targetPx - 4) / h));
+        const approxPrintH = sheet.scrollHeight - 110;
+        if (approxPrintH > targetPx) {
+          const ratio = Math.max(0.88, Math.min(1, (targetPx - 4) / approxPrintH));
           root.style.setProperty("--print-zoom", ratio.toFixed(3));
         }
-
         sheet.style.width = prevWidth;
         sheet.style.padding = prevPad;
       }
 
       function resetPrintVars() {
-        const root = document.documentElement;
-        root.style.removeProperty("--print-zoom");
-        root.style.removeProperty("--print-font");
-        root.style.removeProperty("--print-leading");
-        root.style.removeProperty("--print-sec-gap");
-        root.style.removeProperty("--print-li-gap");
+        document.documentElement.style.removeProperty("--print-zoom");
       }
 
       window.addEventListener("beforeprint", fitA4ForPrint);
