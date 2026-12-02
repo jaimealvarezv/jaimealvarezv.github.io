@@ -1,6 +1,7 @@
 (function () {
   const btnEs = document.getElementById("btn-es");
   const btnEn = document.getElementById("btn-en");
+  const btnPt = document.getElementById("btn-pt");
   const themeBtn = document.getElementById("theme-toggle");
   const printBtn = document.getElementById("print-btn");
 
@@ -9,7 +10,7 @@
                  (window.PAGE_TRANSLATIONS && window.PAGE_TRANSLATIONS.es);
     if (!dict) return;
 
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === "pt" ? "pt-PT" : lang;
     if (dict.page_title) {
       document.title = dict.page_title;
     }
@@ -21,10 +22,9 @@
       }
     });
 
-    if (btnEs && btnEn) {
-      btnEs.setAttribute("aria-pressed", lang === "es" ? "true" : "false");
-      btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
-    }
+    if (btnEs) btnEs.setAttribute("aria-pressed", lang === "es" ? "true" : "false");
+    if (btnEn) btnEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    if (btnPt) btnPt.setAttribute("aria-pressed", lang === "pt" ? "true" : "false");
 
     try {
       localStorage.setItem("portfolio_lang", lang);
@@ -34,13 +34,13 @@
   function initLanguage() {
     const params = new URLSearchParams(window.location.search);
     const urlLang = params.get("lang");
-    if (urlLang === "en" || urlLang === "es") {
+    if (urlLang === "en" || urlLang === "es" || urlLang === "pt") {
       applyLanguage(urlLang);
       return;
     }
     try {
       const saved = localStorage.getItem("portfolio_lang");
-      if (saved === "en" || saved === "es") {
+      if (saved === "en" || saved === "es" || saved === "pt") {
         applyLanguage(saved);
         return;
       }
@@ -58,6 +58,7 @@
 
   if (btnEs) btnEs.addEventListener("click", function () { applyLanguage("es"); });
   if (btnEn) btnEn.addEventListener("click", function () { applyLanguage("en"); });
+  if (btnPt) btnPt.addEventListener("click", function () { applyLanguage("pt"); });
 
   if (themeBtn) {
     themeBtn.addEventListener("click", function () {

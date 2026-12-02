@@ -20,6 +20,7 @@
         <div class="lang-switch" role="group" aria-label="Selector de idioma">
           <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
           <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" id="btn-pt" aria-pressed="false">PT</button>
         </div>
         <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -265,6 +266,51 @@
         conf_txt: "This case study describes high-level architecture and technical capabilities while omitting credentials, internal endpoints, and client operational data.",
         nav_all: "← All Case Studies",
         nav_next: "Next: Clear View Systems (AML & Security) →"
+      },
+      pt: {
+        page_title: "TaxiZone — Estudo de Caso | Jaime Alvarez Vasquez",
+        nav_back: "← Portefólio",
+        nav_overview: "Resumo",
+        nav_arch: "Arquitetura",
+        nav_contrib: "Contribuição",
+        back_home: "← Voltar ao Portefólio",
+        badge: "Estudo de Caso · Mobilidade e Despacho em Tempo Real",
+        title: "TaxiZone — Ecossistema de Mobilidade e Despacho",
+        subtitle: "Ecossistema distribuído de despacho de táxis e gestão de mobilidade em produção (Colômbia), coordenando aplicações móveis, APIs REST, geolocalização, filas por zonas geográficas, painéis operacionais e assistentes de IA.",
+        ov_title: "Resumo e Desafio de Engenharia",
+        ov_sub: "Estado distribuído em tempo real",
+        ov_c1_t: "Visão do Ecossistema",
+        ov_c1_p: "O TaxiZone liga passageiros, motoristas, empresas de transporte e operadores de despacho através de múltiplas aplicações independentes que partilham estado operacional via APIs e uma base de dados MySQL central.",
+        ov_c2_t: "O Desafio Técnico",
+        ov_c2_p: "Coordenar transições de estado consistentes sem condições de corrida nem atribuições duplicadas entre um monólito CakePHP legacy, serviços modernos em Laravel/Node.js, a app Flutter em segundo plano, polígonos GeoJSON e fluxos no WhatsApp/Telegram.",
+        arch_title: "Arquitetura do Ecossistema",
+        arch_sub: "Aplicações, dados e infraestrutura",
+        th_app: "Componente",
+        th_tech: "Tecnologia",
+        th_purpose: "Finalidade",
+        row_admin: "Operações, despacho, motoristas, zonas, pagamentos, documentos e modelos WhatsApp",
+        row_cake: "API central para apps móveis, viagens, motoristas e autenticação legacy",
+        row_node: "APIs REST para app móvel, gestão de pontos de fila (acopios) e web pública",
+        row_flutter: "App de motoristas com localização em segundo plano e painel de monitorização em tempo real",
+        row_ai: "Criação de serviços via WhatsApp/Telegram, STT/TTS e base de conhecimento RAG",
+        contrib_title: "A Minha Contribuição Técnica",
+        contrib_sub: "Backend, móvel, IA e operações",
+        c1_t: "Motor de Despacho e Zonas",
+        c1_1: "Deteção de polígonos GeoJSON (algoritmo Ray Casting) e cálculo de área em km².",
+        c1_2: "Despacho por filas FIFO e por proximidade (Haversine) com timeouts e reatribuição automática.",
+        c1_3: "Serviços especiais em ciclo com deteção de conflitos (ProcessSpecialService) e ACL multiempresa.",
+        c2_t: "App Flutter e Notificações",
+        c2_1: "Arquitetura BLoC para filas, ofertas, carteira e histórico com execução em segundo plano e overlay.",
+        c2_2: "Otimização de Push Notifications (Android, iOS nativo e FCM) com pool HTTP paralelo e cache de payloads.",
+        c2_3: "Pipeline de conformidade documental (3 níveis de imagem) e controlo de saldo (d_wallet).",
+        c3_t: "IA, Cibersegurança e DevOps",
+        c3_1: "Assistente com Gemini 2.5 Flash (NLP, STT/TTS) e RAG com Qdrant para WhatsApp e Telegram.",
+        c3_2: "Testes de penetração (pentesting) e reforço ofensivo/defensivo em APIs REST, webhooks e controlo de acessos.",
+        c3_3: "Orquestração com Docker Compose, PM2 para workers de filas, Dokploy + Traefik e cache do Google Maps.",
+        conf_lbl: "Aviso de confidencialidade:",
+        conf_txt: "Este estudo de caso descreve a arquitetura e capacidades técnicas a alto nível, omitindo credenciais, endpoints internos e dados operacionais de clientes.",
+        nav_all: "← Todos os estudos de caso",
+        nav_next: "Seguinte: Clear View Systems (AML & Cibersegurança) →"
       }
     };
   </script>

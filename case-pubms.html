@@ -20,6 +20,7 @@
         <div class="lang-switch" role="group" aria-label="Selector de idioma">
           <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
           <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" id="btn-pt" aria-pressed="false">PT</button>
         </div>
         <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -222,6 +223,44 @@
         conf_txt: "This case study outlines the ERP architecture while omitting client data, real pricing, credentials, and internal configurations.",
         nav_prev: "← Previous: Clear View Systems",
         nav_next: "Next: A&A Global / TEN →"
+      },
+      pt: {
+        page_title: "PubMS (Liberty Press) — Modernização ERP | Jaime Alvarez Vasquez",
+        nav_back: "← Portefólio",
+        nav_overview: "Resumo",
+        nav_arch: "Arquitetura",
+        nav_contrib: "Contribuição",
+        back_home: "← Voltar ao Portefólio",
+        badge: "Estudo de Caso · Modernização de ERP Industrial",
+        title: "PubMS (Liberty Press) — Modernização de ERP",
+        subtitle: "Iniciativa de modernização a longo prazo de um ERP crítico para a indústria gráfica e de impressão, ligando orçamentos, ordens de produção, inventário, registo de tempos, compras, expedição, faturação e relatórios de custos.",
+        ov_title: "Resumo e Desafio Técnico",
+        ov_sub: "Continuidade operacional sem interrupções",
+        ov_c1_t: "Visão do Projeto",
+        ov_c1_p: "O PubMS evoluiu de uma aplicação 4D tradicional para uma arquitetura híbrida que preserva os fluxos de negócio consolidados enquanto integra persistência relacional em MariaDB e uma camada controlada de APIs REST.",
+        ov_c2_t: "O Desafio",
+        ov_c2_p: "Migrar dados operacionais para MariaDB sem interromper a operação diária, higienizar caracteres problemáticos (apóstrofos e caracteres de controlo) em textos longos e diagnosticar incidências de validação, timestamps e ligações persistentes.",
+        arch_title: "Arquitetura de Solução",
+        arch_sub: "Arquitetura híbrida 4D + MariaDB + Node.js",
+        a1_t: "Camada Desktop e Regras (4D)",
+        a1_p: "4th Dimension fornece a interface operacional, regras de negócio, formulários, métodos, triggers e eventos de base de dados para produção, vendas, expedição e faturação.",
+        a2_t: "Persistência e Integração (MariaDB + Node.js)",
+        a2_p: "MariaDB armazena os dados operacionais relacionais enquanto Node.js/Express (gerido por PM2 com monitorização de estado) expõe APIs REST para troca de orçamentos, ordens de trabalho e higienização de texto.",
+        contrib_title: "A Minha Contribuição e Valor Entregue",
+        contrib_sub: "Modernização incremental em produção",
+        c1_t: "Engenharia 4D e Migração",
+        c1_1: "Desenvolvimento e manutenção de métodos, formulários, triggers e eventos em 4D.",
+        c1_2: "Atualizações controladas da versão 4D e migração operacional de dados para MariaDB/MySQL.",
+        c2_t: "APIs REST e Qualidade de Dados",
+        c2_1: "Construção e manutenção de API REST em Node.js/Express para orçamentos e job tickets.",
+        c2_2: "Higienização de caracteres especiais e não imprimíveis em campos de texto longo.",
+        c3_t: "Capacidades e Suporte",
+        c3_1: "Orçamentos, inventário, compras, expedição, faturação, cartões de ponto e rentabilidade.",
+        c3_2: "Entregas incrementais, controlo de privilégios por perfil e suporte contínuo em produção.",
+        conf_lbl: "Aviso de confidencialidade:",
+        conf_txt: "Descreve-se a arquitetura geral do ERP omitindo dados de clientes, preços reais, credenciais e configurações internas.",
+        nav_prev: "← Anterior: Clear View Systems",
+        nav_next: "Seguinte: A&A Global / TEN →"
       }
     };
   </script>
