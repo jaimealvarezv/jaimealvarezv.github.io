@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Jaime Alvarez Vasquez | Full Stack Senior &amp; Seguridad Informática</title>
+  <meta name="description" content="Curriculum Vitae de Jaime Alvarez Vasquez — Ingeniero Informático (Sistemas), Desarrollador Full Stack Senior, 4D y Seguridad Informática." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .cv-sheet {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 40px;
+      margin: 24px 0 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cv-header {
+      text-align: center;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--primary);
+      margin-bottom: 18px;
+    }
+
+    .cv-header h1 {
+      margin: 0 0 4px;
+      font-size: 1.85rem;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+
+    .cv-headline {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .cv-contact {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .cv-section {
+      margin-top: 16px;
+    }
+
+    .cv-section h2 {
+      margin: 0 0 8px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cv-section p {
+      margin: 0 0 8px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .cv-section ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+    }
+
+    .cv-section li + li {
+      margin-top: 4px;
+    }
+
+    .cv-role {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .cv-role strong {
+      font-size: 0.96rem;
+      color: var(--primary);
+    }
+
+    .cv-role span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      font-style: italic;
+    }
+
+    .cv-sub {
+      margin: 10px 0 6px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .cv-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    @media (max-width: 640px) {
+      .cv-sheet {
+        padding: 22px 18px;
+      }
+    }
+
+    @media print {
+      .cv-toolbar {
+        display: none !important;
+      }
+      .cv-sheet {
+        border: 0;
+        padding: 0;
+        margin: 0;
+        box-shadow: none;
+      }
+      .cv-section {
+        margin-top: 10px;
+      }
+      .cv-section p, .cv-section ul {
+        font-size: 9pt;
+        line-height: 1.35;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">Jaime Alvarez Vasquez</a>
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="nav_portfolio">← Portafolio</a>
+        <a href="index.html#projects" data-i18n="nav_cases">Casos de Estudio</a>
+        <a href="cv.html" data-i18n="nav_cv">CV</a>
+      </nav>
+      <div class="controls">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn" id="btn-es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="cv-toolbar">
+      <a href="index.html" class="breadcrumb" style="margin:0" data-i18n="back_home">← Volver al Portafolio</a>
+      <button type="button" class="btn btn-primary" id="print-btn" data-i18n="btn_print">Imprimir / Guardar PDF</button>
+    </div>
+
+    <article class="cv-sheet">
+      <header class="cv-header">
+        <h1>Jaime Alvarez Vasquez</h1>
+        <p class="cv-headline" data-i18n="headline">
+          Desarrollador Full Stack Senior | Node.js, TypeScript, React, Next.js, APIs REST, Docker y Seguridad Informática
+        </p>
+        <div class="cv-contact">
+          <span data-i18n="location">Portimão, Faro, Portugal (Remoto)</span> ·
+          <a href="tel:+351933950220">+351 933 950 220</a> ·
+          <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a> ·
+          <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </header>
+
+      <section class="cv-section">
+        <h2 data-i18n="s_prof">Perfil Profesional</h2>
+        <p data-i18n="prof_text">
+          Profesional graduado en Ingeniería Informática (Sistemas) y Desarrollador Full Stack Senior con más de 10 años de experiencia diseñando, modernizando y manteniendo aplicaciones web y sistemas empresariales críticos de principio a fin. Especializado en Node.js, TypeScript, React, Next.js, JavaScript, APIs REST, Docker, MySQL/MariaDB y MongoDB, con experiencia en seguridad informática en aplicaciones web y móviles (hacking ético), integraciones empresariales, automatización (n8n), análisis de causa raíz y modernización de sistemas legacy.
+        </p>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="s_skills">Habilidades Técnicas Principales</h2>
+        <ul>
+          <li><strong data-i18n="sk1_l">Backend y APIs:</strong> <span data-i18n="sk1_v">Node.js, TypeScript, JavaScript, APIs REST, Web Services, Laravel, PHP, arquitectura e integración entre componentes.</span></li>
+          <li><strong data-i18n="sk2_l">Frontend:</strong> <span data-i18n="sk2_v">React, Next.js, TypeScript, JavaScript, Vue.js, HTML5/CSS3, Blade, aplicaciones web responsivas.</span></li>
+          <li><strong data-i18n="sk3_l">Bases de Datos:</strong> <span data-i18n="sk3_v">MySQL, MariaDB, MongoDB, SQL, DB2, modelado de datos, migración operativa e integraciones.</span></li>
+          <li><strong data-i18n="sk4_l">DevOps y Cloud:</strong> <span data-i18n="sk4_v">Docker, AWS (Cognito, S3), VPS Linux, n8n, automatización asistida por IA, despliegues y soporte en producción.</span></li>
+          <li><strong data-i18n="sk5_l">Seguridad, Prácticas y Legacy:</strong> <span data-i18n="sk5_v">Seguridad informática (hacking ético en apps web/móviles), Agile/Scrum, pruebas funcionales, análisis de causa raíz y 4th Dimension (4D).</span></li>
+        </ul>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="s_exp">Experiencia Profesional</h2>
+        <div class="cv-role">
+          <strong data-i18n="exp_role">Desarrollador Full Stack Senior &amp; Consultor Independiente de Software (Contractor)</strong>
+          <span data-i18n="exp_meta">Septiembre 2014 – Presente | Remoto desde Portugal | Clientes en EE. UU., Canadá y Portugal</span>
+        </div>
+        <ul>
+          <li data-i18n="e1">Diseñé, desarrollé y aseguré aplicaciones web full stack, móviles, APIs REST y sistemas empresariales en producción para clientes internacionales.</li>
+          <li data-i18n="e2">Construí y modernicé plataformas críticas con Node.js, TypeScript, React, Next.js, Docker y bases de datos SQL/NoSQL (MySQL/MariaDB, MongoDB).</li>
+          <li data-i18n="e3">Ejecuté evaluaciones de seguridad informática y hacking ético en aplicaciones web, móviles y APIs, además de análisis de causa raíz y resolución de incidencias en producción.</li>
+          <li data-i18n="e4">Colaboré con stakeholders técnicos, product owners y equipos de ingeniería remotos con comunicación técnica clara en inglés y español bajo metodologías Agile.</li>
+        </ul>
+
+        <div class="cv-sub" data-i18n="sub_proj">Proyectos Seleccionados en Producción</div>
+        <ul>
+          <li><strong><a href="case-taxizone.html">TaxiZone</a>:</strong> <span data-i18n="p1">Ecosistema de movilidad y despacho en tiempo real con geolocalización, gestión de zonas geográficas, app para conductores, integración con WhatsApp y APIs operativas.</span></li>
+          <li><strong><a href="case-aml.html">Clear View Systems</a>:</strong> <span data-i18n="p2">Plataforma financiera/AML en 4D con validación JSON/XML y APIs REST hacia FINTRAC, Fiji FIU, NZ FIU y AUSTRAC; además de evaluaciones de seguridad informática (hacking ético) en aplicaciones web con Angular, backend .NET y sistemas 4th Dimension.</span></li>
+          <li><strong><a href="case-pubms.html">Liberty Press / PubMS</a>:</strong> <span data-i18n="p3">Modernización de ERP de producción e impresión (presupuestos, inventario, envíos, facturación y reportería) integrando 4D, MariaDB, Node.js, APIs REST y migración operativa de datos.</span></li>
+          <li><strong><a href="case-ten.html">A&amp;A Global Creations / TEN</a>:</strong> <span data-i18n="p4">Ecosistema SaaS multitenant para gestión escolar/Daycare con Next.js, React Native, Laravel y Docker (matrículas, asistencia, facturación, control horario, portal de padres y firma electrónica), incluyendo seguridad informática en aplicaciones web y móviles.</span></li>
+        </ul>
+      </section>
+
+      <section class="cv-section">
+        <h2 data-i18n="s_edu">Educación, Certificaciones e Idiomas</h2>
+        <ul>
+          <li><strong data-i18n="ed1_l">Educación:</strong> <span data-i18n="ed1_v">Ingeniería Informática (Sistemas) — Universidad EAFIT (Colombia).</span></li>
+          <li><strong data-i18n="ed2_l">Certificaciones:</strong> <span data-i18n="ed2_v">Node.js, React JS, Docker, PHP — Verificadas por Talently.</span></li>
+          <li><strong data-i18n="ed3_l">Idiomas:</strong> <span data-i18n="ed3_v">Español: Nativo / Bilingüe  |  Inglés: Competencia profesional de trabajo.</span></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>© <span id="year"></span> Jaime Alvarez Vasquez</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="f_port">Portafolio</a>
+        <a href="mailto:jaimealvarezv@gmail.com">jaimealvarezv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/jaime-a-34b8ba75" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.PAGE_TRANSLATIONS = {
+      es: {
+        page_title: "CV — Jaime Alvarez Vasquez | Full Stack Senior & Seguridad Informática",
+        nav_portfolio: "← Portafolio",
+        nav_cases: "Casos de Estudio",
+        nav_cv: "CV",
+        back_home: "← Volver al Portafolio",
+        btn_print: "Imprimir / Guardar PDF",
+        headline: "Desarrollador Full Stack Senior | Node.js, TypeScript, React, Next.js, APIs REST, Docker y Seguridad Informática",
+        location: "Portimão, Faro, Portugal (Remoto)",
+        s_prof: "Perfil Profesional",
+        prof_text: "Profesional graduado en Ingeniería Informática (Sistemas) y Desarrollador Full Stack Senior con más de 10 años de experiencia diseñando, modernizando y manteniendo aplicaciones web y sistemas empresariales críticos de principio a fin. Especializado en Node.js, TypeScript, React, Next.js, JavaScript, APIs REST, Docker, MySQL/MariaDB y MongoDB, con experiencia en seguridad informática en aplicaciones web y móviles (hacking ético), integraciones empresariales, automatización (n8n), análisis de causa raíz y modernización de sistemas legacy.",
+        s_skills: "Habilidades Técnicas Principales",
+        sk1_l: "Backend y APIs:",
+        sk1_v: "Node.js, TypeScript, JavaScript, APIs REST, Web Services, Laravel, PHP, arquitectura e integración entre componentes.",
+        sk2_l: "Frontend:",
+        sk2_v: "React, Next.js, TypeScript, JavaScript, Vue.js, HTML5/CSS3, Blade, aplicaciones web responsivas.",
+        sk3_l: "Bases de Datos:",
+        sk3_v: "MySQL, MariaDB, MongoDB, SQL, DB2, modelado de datos, migración operativa e integraciones.",
+        sk4_l: "DevOps y Cloud:",
+        sk4_v: "Docker, AWS (Cognito, S3), VPS Linux, n8n, automatización asistida por IA, despliegues y soporte en producción.",
+        sk5_l: "Seguridad, Prácticas y Legacy:",
+        sk5_v: "Seguridad informática (hacking ético en apps web/móviles), Agile/Scrum, pruebas funcionales, análisis de causa raíz y 4th Dimension (4D).",
+        s_exp: "Experiencia Profesional",
+        exp_role: "Desarrollador Full Stack Senior & Consultor Independiente de Software (Contractor)",
+        exp_meta: "Septiembre 2014 – Presente | Remoto desde Portugal | Clientes en EE. UU., Canadá y Portugal",
+        e1: "Diseñé, desarrollé y aseguré aplicaciones web full stack, móviles, APIs REST y sistemas empresariales en producción para clientes internacionales.",
+        e2: "Construí y modernicé plataformas críticas con Node.js, TypeScript, React, Next.js, Docker y bases de datos SQL/NoSQL (MySQL/MariaDB, MongoDB).",
+        e3: "Ejecuté evaluaciones de seguridad informática y hacking ético en aplicaciones web, móviles y APIs, además de análisis de causa raíz y resolución de incidencias en producción.",
+        e4: "Colaboré con stakeholders técnicos, product owners y equipos de ingeniería remotos con comunicación técnica clara en inglés y español bajo metodologías Agile.",
+        sub_proj: "Proyectos Seleccionados en Producción",
+        p1: "Ecosistema de movilidad y despacho en tiempo real con geolocalización, gestión de zonas geográficas, app para conductores, integración con WhatsApp y APIs operativas.",
+        p2: "Plataforma financiera/AML en 4D con validación JSON/XML y APIs REST hacia FINTRAC, Fiji FIU, NZ FIU y AUSTRAC; además de evaluaciones de seguridad informática (hacking ético) en aplicaciones web con Angular, backend .NET y sistemas 4th Dimension.",
+        p3: "Modernización de ERP de producción e impresión (presupuestos, inventario, envíos, facturación y reportería) integrando 4D, MariaDB, Node.js, APIs REST y migración operativa de datos.",
+        p4: "Ecosistema SaaS multitenant para gestión escolar/Daycare con Next.js, React Native, Laravel y Docker (matrículas, asistencia, facturación, control horario, portal de padres y firma electrónica), incluyendo seguridad informática en aplicaciones web y móviles.",
+        s_edu: "Educación, Certificaciones e Idiomas",
+        ed1_l: "Educación:",
+        ed1_v: "Ingeniería Informática (Sistemas) — Universidad EAFIT (Colombia).",
+        ed2_l: "Certificaciones:",
+        ed2_v: "Node.js, React JS, Docker, PHP — Verificadas por Talently.",
+        ed3_l: "Idiomas:",
+        ed3_v: "Español: Nativo / Bilingüe  |  Inglés: Competencia profesional de trabajo.",
+        f_port: "Portafolio"
+      },
+      en: {
+        page_title: "Resume — Jaime Alvarez Vasquez | Senior Full Stack & AppSec",
+        nav_portfolio: "← Portfolio",
+        nav_cases: "Case Studies",
+        nav_cv: "Resume",
+        back_home: "← Back to Portfolio",
+        btn_print: "Print / Save PDF",
+        headline: "Senior Full Stack Developer | Node.js, TypeScript, React, Next.js, REST APIs, Docker & Application Security",
+        location: "Portimão, Faro, Portugal (Remote)",
+        s_prof: "Professional Profile",
+        prof_text: "B.Sc. in Software Engineering (Systems) and Senior Full Stack Developer with 10+ years of experience designing, modernizing, and maintaining business-critical web applications and enterprise systems end-to-end. Specialized in Node.js, TypeScript, React, Next.js, JavaScript, REST APIs, Docker, MySQL/MariaDB, and MongoDB, with experience in web and mobile application security (ethical hacking), enterprise integrations, automation (n8n), root-cause analysis, and legacy modernization.",
+        s_skills: "Core Technical Skills",
+        sk1_l: "Backend & APIs:",
+        sk1_v: "Node.js, TypeScript, JavaScript, REST APIs, Web Services, Laravel, PHP, system architecture and integration.",
+        sk2_l: "Frontend:",
+        sk2_v: "React, Next.js, TypeScript, JavaScript, Vue.js, HTML5/CSS3, Blade, responsive web applications.",
+        sk3_l: "Databases:",
+        sk3_v: "MySQL, MariaDB, MongoDB, SQL, DB2, data modeling, operational migrations, and integrations.",
+        sk4_l: "DevOps & Cloud:",
+        sk4_v: "Docker, AWS (Cognito, S3), Linux VPS, n8n, AI-assisted automation, deployments, and production support.",
+        sk5_l: "Security, Practices & Legacy:",
+        sk5_v: "Application security (ethical hacking for web/mobile), Agile/Scrum, functional testing, root-cause analysis, and 4th Dimension (4D).",
+        s_exp: "Professional Experience",
+        exp_role: "Senior Full Stack Developer & Independent Software Consultant (Contractor)",
+        exp_meta: "September 2014 – Present | Remote from Portugal | Clients in US, Canada, and Portugal",
+        e1: "Designed, developed, and secured full-stack web apps, mobile apps, REST APIs, and enterprise systems in production for international clients.",
+        e2: "Built and modernized business-critical platforms using Node.js, TypeScript, React, Next.js, Docker, and SQL/NoSQL databases (MySQL/MariaDB, MongoDB).",
+        e3: "Conducted application security assessments and ethical hacking across web, mobile, and APIs, alongside root-cause analysis and production troubleshooting.",
+        e4: "Collaborated with technical stakeholders, product owners, and remote engineering teams in English and Spanish under Agile methodologies.",
+        sub_proj: "Selected Production Projects",
+        p1: "Real-time mobility and dispatch ecosystem with geolocation, zone management, driver mobile app, WhatsApp integration, and operational APIs.",
+        p2: "4D financial/AML platform with JSON/XML validation and REST APIs to FINTRAC, Fiji FIU, NZ FIU, and AUSTRAC; plus application security assessments (ethical hacking) for Angular web apps, .NET backends, and 4th Dimension systems.",
+        p3: "Modernization of a printing/production ERP (estimates, inventory, shipping, invoicing, reporting) integrating 4D, MariaDB, Node.js, REST APIs, and operational data migration.",
+        p4: "Multi-tenant SaaS ecosystem for daycare management using Next.js, React Native, Laravel, and Docker (enrollment, attendance, billing, time tracking, parent portal, e-signatures), including web and mobile application security.",
+        s_edu: "Education, Certifications & Languages",
+        ed1_l: "Education:",
+        ed1_v: "B.Sc. in Software Engineering (Systems) — Universidad EAFIT (Colombia).",
+        ed2_l: "Certifications:",
+        ed2_v: "Node.js, React JS, Docker, PHP — Verified by Talently.",
+        ed3_l: "Languages:",
+        ed3_v: "Spanish: Native / Bilingual  |  English: Professional working proficiency.",
+        f_port: "Portfolio"
+      }
+    };
+  </script>
+  <script src="i18n.js"></script>
+</body>
+</html>
